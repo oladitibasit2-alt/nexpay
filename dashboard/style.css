@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    overflow:hidden;
+}
+
+.logindashboard{
+    width:100%;
+    height:100vh;
+    background:linear-gradient(rgba(6,22,53,.8),rgba(6,22,53,.8)),url(/images/62999647d0365e7e931a25e6.jpg);
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:420px;
+    
+}
+
+.form{
+    display:none;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(20px);
+    border-radius:18px;
+    padding:40px;
+    box-shadow:0 10px 35px rgba(0,0,0,.4);
+
+}
+
+.form.active{
+    display:block;
+}
+
+h1{
+    color:#fff;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.form p{
+    color:#ddd;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    height:55px;
+    margin-bottom:18px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    padding:0 15px;
+    background:rgba(255,255,255,.15);
+    color:#fff;
+    font-size:16px;
+}
+
+input::placeholder{
+    color:#ddd;
+}
+
+input:focus{
+    border:1px solid #4b7cff;
+}
+
+button{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:#fff;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+.switch{
+    margin-top:20px;
+    text-align:center;
+}
+
+.switch span{
+    color:#4ea3ff;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+#loginMessage,
+#signupMessage{
+    margin-top:15px;
+    text-align:center;
+}
+#showLogin a{
+    color:#4ea3ff;
+    font-weight:bold;
+    text-decoration:none;  
+}
+#showSignup a{
+    color:#4ea3ff;
+    font-weight:bold;
+    text-decoration:none;  
+}
+
+
+@media(max-width:500px){
+
+.container{
+    width:95%;
+}
+
+.form{
+    padding:30px 20px;
+
+}
+
+}

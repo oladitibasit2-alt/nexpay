@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NexPay Transactions</title>
+    <link rel="stylesheet" href="trancasctions.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar" id="sidebar">
+            <div class="logo-container">
+                <img src="/images/nexpay-logo.png.png" alt="" />
+            </div>
+
+            <!-- SIDEBAR BALANCE -->
+
+            <div class="balance-section">
+                <p>Available Balance</p>
+
+                <div class="balance-row">
+                    <h2 id="accountBalance">₦142,580.42</h2>
+
+                    <i class="fa-solid fa-eye" id="toggleBalance"></i>
+                </div>
+            </div>
+
+            <!-- NAVIGATION -->
+
+            <nav class="sidebar-navigation">
+                <a href="dashboard.html" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-gauge-high"></i>
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="accounts.html" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </span>
+                    <span>Account</span>
+                </a>
+
+                <a href="transactions.html" class="nav-item active">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-scroll"></i>
+                    </span>
+                    <span>Transactions</span>
+                </a>
+
+                <a href="cards.html" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-regular fa-credit-card"></i>
+                    </span>
+                    <span>Cards</span>
+                </a>
+
+                <a href="beneficiaries.html" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-regular fa-circle-user"></i>
+                    </span>
+                    <span>Beneficiaries</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-mobile"></i>
+                    </span>
+                    <span>Airtime & Data</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-file-invoice"></i>
+                    </span>
+                    <span>Bills Payment</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-piggy-bank"></i>
+                    </span>
+                    <span>Savings</span>
+                </a>
+            </nav>
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item">
+                    <span class="nav-icon"><i class="fa-solid fa-gear"></i></span>
+                    <span>Settings</span>
+                </a>
+
+                <button class="logout-button" id="logoutBtn">
+                    <span><i class="fa-solid fa-arrow-right-from-bracket"></i></span>
+                    <span>Log out</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+            <!-- TOP HEADER -->
+
+            <header class="top-header">
+                <button class="mobile-menu" id="menuBtn">☰</button>
+
+                <!-- SEARCH -->
+
+                <div class="search-container">
+                    <span class="search-icon"> ⌕ </span>
+
+                    <input type="text" id="searchInput" placeholder="Search transactions, bills, beneficiaries..." />
+                </div>
+
+                <!-- USER AREA -->
+
+                <div class="header-user">
+                    <div class="notification">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-count"> 3 </span>
+                    </div>
+
+                    <div class="user-avatar">
+                        <span id="userInitial"> AT </span>
+                    </div>
+
+                    <div class="user-details">
+                        <strong id="userName"> ADEOLA T. </strong>
+                        <span> Registered Member. </span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- TRANSACTIONS CONTENT -->
+            <section class="transactions-content">
+                <!-- PAGE TITLE -->
+                <div class="page-header">
+                    <div>
+                        <h1>Transactions</h1>
+                        <p>View and manage all your financial transactions.</p>
+                    </div>
+
+                    <button class="download-btn" id="downloadBtn">
+                        <i class="fa-solid fa-download"></i>
+                        Download Statement
+                    </button>
+                </div>
+
+                <!-- SUMMARY CARDS -->
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <div class="summary-icon blue">
+                            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                        </div>
+
+                        <div>
+                            <span> Total Transactions </span>
+                            <h2 id="totalTransactions">4</h2>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon green">
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </div>
+
+                        <div>
+                            <span> Total Income </span>
+
+                            <h2>₦250,000.00</h2>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon red">
+                            <i class="fa-solid fa-arrow-up"></i>
+                        </div>
+
+                        <div>
+                            <span> Total Expenses </span>
+
+                            <h2>₦45,870.10</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TRANSACTION CARD -->
+                <div class="transaction-card">
+                    <!-- FILTER HEADER -->
+                    <div class="transaction-header">
+                        <div>
+                            <h2>Transaction History</h2>
+                            <p>Your recent account activity</p>
+                        </div>
+
+                        <div class="filters">
+                            <!-- SEARCH -->
+                            <div class="transaction-search">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+
+                                <input type="text" id="transactionSearch" placeholder="Search transaction" />
+                            </div>
+
+                            <!-- TYPE FILTER -->
+                            <select id="typeFilter">
+                                <option value="all">All Types</option>
+
+                                <option value="income">Income</option>
+
+                                <option value="expense">Expense</option>
+                            </select>
+
+                            <!-- DATE FILTER -->
+                            <select id="dateFilter">
+                                <option value="all">All Time</option>
+
+                                <option value="today">Today</option>
+
+                                <option value="week">This Week</option>
+
+                                <option value="month">This Month</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- TABLE -->
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Transaction</th>
+
+                                    <th>Date</th>
+
+                                    <th>Category</th>
+
+                                    <th>Status</th>
+
+                                    <th>Amount</th>
+
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="transactionList">
+                                <!-- KONGA -->
+                                <tr data-type="expense" data-name="Konga Online Shopping">
+                                    <td>
+                                        <div class="transaction-name">
+                                            <div class="transaction-icon shopping">
+                                                <i class="fa-solid fa-cart-shopping"></i>
+                                            </div>
+
+                                            <div>
+                                                <strong> Jumia Online Shopping </strong>
+
+                                                <span> TXN-20231024001 </span>
+                                            </div>
+                                        </div>
+                                    </td>
+
+                                    <td>
+                                        Jul 24, 2026
+                                        <small>2:45 PM</small>
+                                    </td>
+
+                                    <td>Shopping</td>
+
+                                    <td>
+                                        <span class="status completed"> Completed </span>
+                                    </td>
+
+                                    <td class="amount expense">-₦21,750.00</td>
+
+                                    <td>
+                                        <button class="view-btn" onclick="
+                          showTransaction(
+                            'Jumia Online Shopping',
+                            '-₦21,750.00',
+                            'Shopping',
+                            'Jul 24, 2026',
+                            'Completed',
+                          )
+                        ">
+                                            View
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <!-- SALARY -->
+                                <tr data-type="income" data-name="Salary from Gigstech Ltd.">
+                                    <td>
+                                        <div class="transaction-name">
+                                            <div class="transaction-icon salary">
+                                                <i class="fa-solid fa-briefcase"></i>
+                                            </div>
+
+                                            <div>
+                                                <strong> Salary from Gigstech Ltd. </strong>
+
+                                                <span> TXN-20231023002 </span>
+                                            </div>
+                                        </div>
+                                    </td>
+
+                                    <td>
+                                        Jul 23, 2026
+                                        <small>9:00 AM</small>
+                                    </td>
+
+                                    <td>Income</td>
+
+                                    <td>
+                                        <span class="status completed"> Completed </span>
+                                    </td>
+
+                                    <td class="amount income">+₦250,000.00</td>
+
+                                    <td>
+                                        <button class="view-btn" onclick="
+                          showTransaction(
+                            'Salary from TechCorp Ltd.',
+                            '+₦250,000.00',
+                            'Income',
+                            'Jul 23, 2026',
+                            'Completed',
+                          )
+                        ">
+                                            View
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <!-- DOMINOS -->
+                                <tr data-type="expense" data-name="Domino's Pizza">
+                                    <td>
+                                        <div class="transaction-name">
+                                            <div class="transaction-icon dining">
+                                                <i class="fa-solid fa-utensils"></i>
+                                            </div>
+
+                                            <div>
+                                                <strong> Domino's Pizza </strong>
+
+                                                <span> TXN-20231022003 </span>
+                                            </div>
+                                        </div>
+                                    </td>
+
+                                    <td>
+                                        Jul 22, 2026
+                                        <small>8:12 PM</small>
+                                    </td>
+
+                                    <td>Dining</td>
+
+                                    <td>
+                                        <span class="status completed"> Completed </span>
+                                    </td>
+
+                                    <td class="amount expense">-₦8,500.00</td>
+
+                                    <td>
+                                        <button class="view-btn" onclick="
+                          showTransaction(
+                            'Domino’s Pizza',
+                            '-₦8,500.00',
+                            'Dining',
+                            'Jul 22, 2026',
+                            'Completed',
+                          )
+                        ">
+                                            View
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <!-- IBADAN ELECTRICITY -->
+                                <tr data-type="expense" data-name="Ibadan Electricity">
+                                    <td>
+                                        <div class="transaction-name">
+                                            <div class="transaction-icon utility">
+                                                <i class="fa-solid fa-bolt"></i>
+                                            </div>
+
+                                            <div>
+                                                <strong> Ibadan Electricity </strong>
+
+                                                <span> TXN-20231020004 </span>
+                                            </div>
+                                        </div>
+                                    </td>
+
+                                    <td>
+                                        Jul 20, 2026
+                                        <small>10:30 AM</small>
+                                    </td>
+
+                                    <td>Utilities</td>
+
+                                    <td>
+                                        <span class="status completed"> Completed </span>
+                                    </td>
+
+                                    <td class="amount expense">-₦15,620.10</td>
+
+                                    <td>
+                                        <button class="view-btn" onclick="
+                          showTransaction(
+                            'Ibadan Electricity',
+                            '-₦15,620.10',
+                            'Utilities',
+                            'Jul 20, 2026',
+                            'Completed',
+                          )
+                        ">
+                                            View
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- PAGINATION -->
+                    <div class="pagination">
+                        <button id="previousBtn">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+
+                        <button class="page active">1</button>
+
+                        <button id="nextBtn">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- TRANSACTION MODAL -->
+
+    <div class="modal" id="transactionModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="modal-icon">
+                <i class="fa-solid fa-receipt"></i>
+            </div>
+
+            <h2>Transaction Details</h2>
+
+            <div class="modal-details">
+                <div>
+                    <span> Transaction </span>
+
+                    <strong id="modalName"> - </strong>
+                </div>
+
+                <div>
+                    <span> Amount </span>
+
+                    <strong id="modalAmount"> - </strong>
+                </div>
+
+                <div>
+                    <span> Category </span>
+
+                    <strong id="modalCategory"> - </strong>
+                </div>
+
+                <div>
+                    <span> Date </span>
+
+                    <strong id="modalDate"> - </strong>
+                </div>
+
+                <div>
+                    <span> Status </span>
+
+                    <strong class="modal-status">
+                        <span id="modalStatus"> - </span>
+                    </strong>
+                </div>
+            </div>
+
+            <button class="modal-done" id="modalDone">Done</button>
+        </div>
+    </div>
+
+    <script src="transactions.js"></script>
+</body>
+
+</html>

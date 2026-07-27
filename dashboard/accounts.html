@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NexPay Accounts</title>
+    <link rel="stylesheet" href="accounts.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" />
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar" id="sidebar">
+            <div class="logo-container">
+                <img src="/images/nexpay-logo.png.png" alt="" />
+            </div>
+
+            <!-- SIDEBAR BALANCE -->
+
+            <div class="balance-section">
+                <p>Available Balance</p>
+
+                <div class="balance-row">
+                    <h2 id="accountBalance">₦142,580.42</h2>
+
+                    <i class="fa-solid fa-eye" id="toggleBalance"></i>
+                </div>
+            </div>
+
+            <!-- NAVIGATION -->
+
+            <nav class="sidebar-navigation">
+                <a href="dashboard.html" class="nav-item ">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-gauge-high"></i>
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="accounts.html" class="nav-item active">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </span>
+                    <span>Account</span>
+                </a>
+
+                <a href="transactions.html" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-scroll"></i>
+                    </span>
+                    <span>Transactions</span>
+                </a>
+
+                <a href="cards.html" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-regular fa-credit-card"></i>
+                    </span>
+                    <span>Cards</span>
+                </a>
+
+                <a href="beneficiaries.html" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-regular fa-circle-user"></i>
+                    </span>
+                    <span>Beneficiaries</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-mobile"></i>
+                    </span>
+                    <span>Airtime & Data</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-file-invoice"></i>
+                    </span>
+                    <span>Bills Payment</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">
+                        <i class="fa-solid fa-piggy-bank"></i>
+                    </span>
+                    <span>Savings</span>
+                </a>
+            </nav>
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item">
+                    <span class="nav-icon"><i class="fa-solid fa-gear"></i></span>
+                    <span>Settings</span>
+                </a>
+
+                <button class="logout-button" id="logoutBtn">
+                    <span><i class="fa-solid fa-arrow-right-from-bracket"></i></span>
+                    <span>Log out</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+            <!-- TOP HEADER -->
+
+            <header class="top-header">
+                <button class="mobile-menu" id="menuBtn">☰</button>
+
+                <!-- SEARCH -->
+
+                <div class="search-container">
+                    <span class="search-icon"> ⌕ </span>
+
+                    <input type="text" id="searchInput" placeholder="Search transactions, bills, beneficiaries..." />
+                </div>
+
+                <!-- USER AREA -->
+
+                <div class="header-user">
+                    <div class="notification">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-count"> 3 </span>
+                    </div>
+
+                    <div class="user-avatar">
+                        <span id="userInitial"> AT </span>
+                    </div>
+
+                    <div class="user-details">
+                        <strong id="userName"> ADEOLA T. </strong>
+                        <span> Registered Member. </span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- ================= ACCOUNT PAGE ================= -->
+
+            <section class="account-content">
+                <!-- PAGE HEADER -->
+
+                <div class="page-header">
+                    <div>
+                        <h1>Account</h1>
+
+                        <p>Manage your profile and account information.</p>
+                    </div>
+
+                    <!-- <button class="edit-profile-btn" id="editProfileBtn">
+                        <i class="fa-solid fa-pen"></i>
+
+                        Edit Profile
+                    </button> -->
+                </div>
+
+                <!-- PROFILE CARD -->
+
+                <div class="profile-card">
+                    <div class="profile-image">
+                        <img src="/images/closeup-young-female-professional-making-eye-contact-against-colored-background.jpg" id="profileImage" alt="Profile" />
+
+                        <label for="profileUpload" class="camera-button">
+                            <i class="fa-solid fa-camera"></i>
+                        </label>
+
+                        <input type="file" id="profileUpload" accept="image/*" hidden />
+                    </div>
+
+                    <div class="profile-info">
+                        <h2>Adeola Thompson</h2>
+
+                        <p>
+                            <i class="fa-solid fa-envelope"></i>
+                            adeola@nexpay.com
+                        </p>
+
+                        <span>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Verified Account
+                        </span>
+                    </div>
+                </div>
+
+                <!-- ACCOUNT GRID -->
+
+                <div class="account-grid">
+                    <!-- PERSONAL INFORMATION -->
+
+                    <div class="account-card">
+                        <div class="card-header">
+                            <div>
+                                <h2>Personal Information</h2>
+                                <p>Your personal account details.</p>
+                            </div>
+
+                            <button id="editPersonal" class="edit-button">Edit</button>
+                        </div>
+
+                        <div class="information-grid">
+                            <div class="information-item">
+                                <span> Full Name </span>
+                                <strong> Adeola Thompson </strong>
+                            </div>
+
+                            <div class="information-item">
+                                <span> Email Address </span>
+                                <strong> adeola@nexpay.com </strong>
+                            </div>
+
+                            <div class="information-item">
+                                <span> Phone Number </span>
+                                <strong> +234 705 331 7620 </strong>
+                            </div>
+
+                            <div class="information-item">
+                                <span> Date of Birth </span>
+                                <strong> 22 September 1999 </strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ACCOUNT DETAILS -->
+
+                    <div class="account-card">
+                        <div class="card-header">
+                            <div>
+                                <h2>Account Details</h2>
+
+                                <p>Your NexPay account information.</p>
+                            </div>
+                        </div>
+
+                        <div class="account-details">
+                            <div class="detail-row">
+                                <div class="detail-icon">
+                                    <i class="fa-solid fa-user"></i>
+                                </div>
+
+                                <div class="detail-text">
+                                    <span> Account Name </span>
+                                    <strong> Adeola Thompson </strong>
+                                </div>
+                            </div>
+
+                            <div class="detail-row">
+                                <div class="detail-icon">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                </div>
+
+                                <div class="detail-text">
+                                    <span> Account Number </span>
+                                    <strong id="accountNumber"> 0442 1234 5678 </strong>
+                                </div>
+
+                                <button class="copy-button" id="copyAccount">
+                                    <i class="fa-solid fa-copy"></i>
+                                </button>
+                            </div>
+
+                            <div class="detail-row">
+                                <div class="detail-icon">
+                                    <i class="fa-solid fa-calendar"></i>
+                                </div>
+
+                                <div class="detail-text">
+                                    <span> Account Created </span>
+                                    <strong> June 27, 2024 </strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PREFERENCES -->
+
+                    <div class="account-card preferences-card">
+                        <div class="card-header">
+                            <div>
+                                <h2>Preferences</h2>
+                                <p>Customize your NexPay experience.</p>
+                            </div>
+                        </div>
+
+                        <div class="preference-row">
+                            <div class="preference-icon">
+                                <i class="fa-solid fa-bell"></i>
+                            </div>
+
+                            <div class="preference-text">
+                                <strong> Notifications </strong>
+                                <span> Receive transaction notifications </span>
+                            </div>
+
+                            <label class="switch">
+                                <input type="checkbox" checked id="notifications" />
+
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="preference-row">
+                            <div class="preference-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+
+                            <div class="preference-text">
+                                <strong> Email Updates </strong>
+
+                                <span> Receive important account updates </span>
+                            </div>
+
+                            <label class="switch">
+                                <input type="checkbox" checked id="emailUpdates" />
+
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="accounts.js"></script>
+</body>
+
+</html>
