@@ -22,7 +22,11 @@ document.querySelectorAll(".nav-item").forEach(item => {
             link === "accounts.html" ||
             link === "transactions.html"||
             link === "cards.html"||
-            link === "beneficiaries.html"
+            link === "beneficiaries.html"||
+            link === "airtime&data.html"||
+            link === "billspayment.html"||
+            link === "savings.html"||
+            link === "settings.html"
 
         ) {
             return;

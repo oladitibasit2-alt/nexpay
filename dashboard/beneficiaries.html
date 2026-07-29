@@ -1,116 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Nexpay Beneficiaries</title>
-    <link rel="stylesheet" href="beneficiaries.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
-</head>
-<body>
+    <link rel="stylesheet" href="beneficiaries.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+    />
+  </head>
+  <body>
     <div class="dashboard-container">
       <!-- SIDEBAR -->
 
       <aside class="sidebar" id="sidebar">
         <div class="logo-container">
-        <img src="/images/nexpay-logo.png.png" alt="">
+          <img src="/images/nexpay-logo.png.png" alt="" />
         </div>
 
         <!-- SIDEBAR BALANCE -->
 
         <div class="balance-section">
+          <p>Available Balance</p>
 
-    <p>Available Balance</p>
+          <div class="balance-row">
+            <h2 id="accountBalance">₦142,580.42</h2>
 
-    <div class="balance-row">
-
-        <h2 id="accountBalance">
-            ₦142,580.42
-        </h2>
-
-        <i
-            class="fa-solid fa-eye"
-            id="toggleBalance"
-        ></i>
-
-    </div>
-
-</div>
-
+            <i class="fa-solid fa-eye" id="toggleBalance"></i>
+          </div>
+        </div>
 
         <!-- NAVIGATION -->
 
         <nav class="sidebar-navigation">
+          <a href="dashboard.html" class="nav-item">
+            <span class="nav-icon">
+              <i class="fa-solid fa-gauge-high"></i>
+            </span>
+            <span>Dashboard</span>
+          </a>
 
-    <a href="dashboard.html" class="nav-item ">
-        <span class="nav-icon">
-            <i class="fa-solid fa-gauge-high"></i>
-        </span>
-        <span>Dashboard</span>
-    </a>
+          <a href="accounts.html" class="nav-item">
+            <span class="nav-icon">
+              <i class="fa-solid fa-building-columns"></i>
+            </span>
+            <span>Account</span>
+          </a>
 
-    <a href="accounts.html" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-solid fa-building-columns"></i>
-        </span>
-        <span>Account</span>
-    </a>
+          <a href="transactions.html" class="nav-item">
+            <span class="nav-icon">
+              <i class="fa-solid fa-scroll"></i>
+            </span>
+            <span>Transactions</span>
+          </a>
 
-    <a href="transactions.html" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-solid fa-scroll"></i>
-        </span>
-        <span>Transactions</span>
-    </a>
+          <a href="cards.html" class="nav-item">
+            <span class="nav-icon">
+              <i class="fa-regular fa-credit-card"></i>
+            </span>
+            <span>Cards</span>
+          </a>
 
-    <a href="cards.html" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-regular fa-credit-card"></i>
-        </span>
-        <span>Cards</span>
-    </a>
+          <a href="beneficiaries.html" class="nav-item active">
+            <span class="nav-icon">
+              <i class="fa-regular fa-circle-user"></i>
+            </span>
+            <span>Beneficiaries</span>
+          </a>
 
-    <a href="beneficiaries.html" class="nav-item active">
-        <span class="nav-icon">
-            <i class="fa-regular fa-circle-user"></i>
-        </span>
-        <span>Beneficiaries</span>
-    </a>
+          <a href="airtime&data.html" class="nav-item">
+            <span class="nav-icon">
+              <i class="fa-solid fa-mobile"></i>
+            </span>
+            <span>Airtime & Data</span>
+          </a>
 
-    <a href="#" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-solid fa-mobile"></i>
-        </span>
-        <span>Airtime & Data</span>
-    </a>
+          <a href="billspayment.html" class="nav-item">
+            <span class="nav-icon">
+              <i class="fa-solid fa-file-invoice"></i>
+            </span>
+            <span>Bills Payment</span>
+          </a>
 
-    <a href="#" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-solid fa-file-invoice"></i>
-        </span>
-        <span>Bills Payment</span>
-    </a>
-
-    <a href="#" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-solid fa-piggy-bank"></i>
-        </span>
-        <span>Savings</span>
-    </a>
-
-
-</nav>
+          <a href="savings.html" class="nav-item">
+            <span class="nav-icon">
+              <i class="fa-solid fa-piggy-bank"></i>
+            </span>
+            <span>Savings</span>
+          </a>
+        </nav>
 
         <!-- SIDEBAR BOTTOM -->
 
         <div class="sidebar-bottom">
-          
-
-          <a href="#" class="nav-item">
+          <a href="settings.html" class="nav-item">
             <span class="nav-icon"><i class="fa-solid fa-gear"></i></span>
             <span>Settings</span>
           </a>
-
 
           <button class="logout-button" id="logoutBtn">
             <span><i class="fa-solid fa-arrow-right-from-bracket"></i></span>
@@ -121,957 +108,559 @@
 
       <!-- MAIN CONTENT -->
 
-        <main class="main-content">
-            <!-- TOP HEADER -->
+      <main class="main-content">
+        <!-- TOP HEADER -->
 
-            <header class="top-header">
-                <button class="mobile-menu" id="menuBtn">☰</button>
+        <header class="top-header">
+          <button class="mobile-menu" id="menuBtn">☰</button>
 
-                <!-- SEARCH -->
+          <!-- SEARCH -->
 
-                <div class="search-container">
-                    <span class="search-icon"> ⌕ </span>
+          <div class="search-container">
+            <span class="search-icon"> ⌕ </span>
 
-                    <input type="text" id="searchInput" placeholder="Search transactions, bills, beneficiaries..." />
-                </div>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search transactions, bills, beneficiaries..."
+            />
+          </div>
 
-                <!-- USER AREA -->
+          <!-- USER AREA -->
 
-                <div class="header-user">
-                    <div class="notification">
-                        <i class="fa-regular fa-bell"></i>
-                        <span class="notification-count"> 3 </span>
-                    </div>
+          <div class="header-user">
+            <div class="notification">
+              <i class="fa-regular fa-bell"></i>
+              <span class="notification-count"> 3 </span>
+            </div>
 
-                    <div class="user-avatar">
-                        <span id="userInitial"> AT </span>
-                    </div>
+            <div class="user-avatar">
+              <span id="userInitial"> AT </span>
+            </div>
 
-                    <div class="user-details">
-                        <strong id="userName"> ADEOLA T. </strong>
-                        <span> Registered Member. </span>
-                    </div>
-                </div>
-            </header>
-             <!-- PAGE CONTENT -->
+            <div class="user-details">
+              <strong id="userName"> ADEOLA T. </strong>
+              <span> Registered Member. </span>
+            </div>
+          </div>
+        </header>
+
+        <!-- PAGE CONTENT -->
         <section class="page-content">
+          <!-- PAGE TITLE -->
+          <div class="page-heading">
+            <div>
+              <h1>Beneficiaries</h1>
 
+              <p>
+                Manage your saved beneficiaries for fast and secure transfers.
+              </p>
+            </div>
 
-            <!-- PAGE TITLE -->
-            <div class="page-heading">
+            <button class="add-beneficiary" id="addBeneficiaryBtn">
+              <i class="fa-solid fa-plus"></i>
 
-                <div>
+              Add New Beneficiary
+            </button>
+          </div>
 
-                    <h1>Beneficiaries</h1>
+          <!-- SUMMARY CARDS -->
+          <div class="summary-cards">
+            <div class="summary-card">
+              <div class="summary-icon blue">
+                <i class="fa-solid fa-users"></i>
+              </div>
 
-                    <p>
-                        Manage your saved beneficiaries for fast and secure transfers.
-                    </p>
+              <div>
+                <p>Total Beneficiaries</p>
 
-                </div>
+                <h2>6</h2>
 
+                <span>All your beneficiaries</span>
+              </div>
+            </div>
 
-                <button
-                    class="add-beneficiary"
-                    id="addBeneficiaryBtn"
-                >
+            <div class="summary-card">
+              <div class="summary-icon green">
+                <i class="fa-solid fa-user-check"></i>
+              </div>
 
-                    <i class="fa-solid fa-plus"></i>
+              <div>
+                <p>Active Beneficiaries</p>
 
-                    Add New Beneficiary
+                <h2>5</h2>
 
+                <span>Ready for transfers</span>
+              </div>
+            </div>
+
+            <div class="summary-card">
+              <div class="summary-icon orange">
+                <i class="fa-regular fa-clock"></i>
+              </div>
+
+              <div>
+                <p>Pending Approvals</p>
+
+                <h2>1</h2>
+
+                <span>Awaiting approval</span>
+              </div>
+            </div>
+
+            <div class="summary-card">
+              <div class="summary-icon purple">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+
+              <div>
+                <p>Trusted Beneficiaries</p>
+
+                <h2>5</h2>
+
+                <span>Verified & trusted</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- BENEFICIARIES TABLE -->
+          <section class="beneficiary-container">
+            <!-- FILTER BAR -->
+            <div class="filter-bar">
+              <div class="beneficiary-search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                  type="text"
+                  id="tableSearch"
+                  placeholder="Search beneficiaries..."
+                />
+              </div>
+
+              <select id="bankFilter">
+                <option value="all">All Banks</option>
+
+                <option value="Opay MFB">Opay MFB</option>
+
+                <option value="Palmpay">Palmpay</option>
+
+                <option value="Uba Bank">Uba Bank</option>
+
+                <option value="First Bank">First Bank</option>
+
+                <option value="Zenith Bank">Zenith Bank</option>
+
+                <option value="Fidelity Bank">Fidelity Bank</option>
+              </select>
+
+              <select id="statusFilter">
+                <option value="all">All Status</option>
+
+                <option value="Active">Active</option>
+
+                <option value="Pending">Pending</option>
+              </select>
+
+              <button class="export-button" id="exportBtn">
+                <i class="fa-solid fa-download"></i>
+
+                Export List
+              </button>
+            </div>
+
+            <!-- TABLE -->
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Beneficiary</th>
+
+                    <th>Bank Details</th>
+
+                    <th>Account Number</th>
+
+                    <th>Date Added</th>
+
+                    <th>Status</th>
+
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+
+                <tbody id="beneficiaryTable">
+                  <tr
+                    data-name="Oladiti Basit"
+                    data-bank="Opay MFB"
+                    data-status="Active"
+                  >
+                    <td>
+                      <div class="beneficiary-info">
+                        <div class="avatar blue-avatar">O.B</div>
+
+                        <div>
+                          <strong> Oladiti Basit </strong>
+
+                          <span class="personal"> Personal </span>
+                        </div>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="bank-info">
+                        <div class="bank-logo opay">O</div>
+
+                        <span> Opay MFB </span>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="account-number">
+                        7053317620
+
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                    </td>
+
+                    <td>
+                      Jul 24, 2026
+                      <small>2:45 PM</small>
+                    </td>
+
+                    <td>
+                      <span class="status active-status"> ● Active </span>
+                    </td>
+
+                    <td>
+                      <button class="action-button">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr
+                    data-name="Oladiti Basit"
+                    data-bank="Palmpay"
+                    data-status="Active"
+                  >
+                    <td>
+                      <div class="beneficiary-info">
+                        <div class="avatar green-avatar">O.B</div>
+
+                        <div>
+                          <strong> Oladiti Basit </strong>
+
+                          <span class="personal"> Personal </span>
+                        </div>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="bank-info">
+                        <div class="bank-logo palmpay">P</div>
+
+                        <span> Palmpay </span>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="account-number">
+                        705331760
+
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                    </td>
+
+                    <td>
+                      Jul 23, 2026
+                      <small>9:00 AM</small>
+                    </td>
+
+                    <td>
+                      <span class="status active-status"> ● Active </span>
+                    </td>
+
+                    <td>
+                      <button class="action-button">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr
+                    data-name="Oladiti Basit"
+                    data-bank="Uba Bank"
+                    data-status="Active"
+                  >
+                    <td>
+                      <div class="beneficiary-info">
+                        <div class="avatar purple-avatar">O.B</div>
+
+                        <div>
+                          <strong> Oladiti Basit </strong>
+
+                          <span class="business"> Business </span>
+                        </div>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="bank-info">
+                        <div class="bank-logo uba">U</div>
+
+                        <span> Uba Bank </span>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="account-number">
+                        21153756
+
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                    </td>
+
+                    <td>
+                      July 22, 2026
+                      <small>8:12 PM</small>
+                    </td>
+
+                    <td>
+                      <span class="status active-status"> ● Active </span>
+                    </td>
+
+                    <td>
+                      <button class="action-button">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr
+                    data-name="Adewale Bello"
+                    data-bank="First Bank"
+                    data-status="Active"
+                  >
+                    <td>
+                      <div class="beneficiary-info">
+                        <div class="avatar yellow-avatar">A.B</div>
+
+                        <div>
+                          <strong> Adewale Bello </strong>
+
+                          <span class="personal"> Personal </span>
+                        </div>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="bank-info">
+                        <div class="bank-logo firstbank">F</div>
+
+                        <span> First Bank </span>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="account-number">
+                        30553610
+
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                    </td>
+
+                    <td>
+                      Jul 20, 2026
+                      <small>10:30 AM</small>
+                    </td>
+
+                    <td>
+                      <span class="status active-status"> ● Active </span>
+                    </td>
+
+                    <td>
+                      <button class="action-button">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr
+                    data-name="Taofeek Owolabi"
+                    data-bank="Zenith Bank"
+                    data-status="Pending"
+                  >
+                    <td>
+                      <div class="beneficiary-info">
+                        <div class="avatar pink-avatar">T.O</div>
+
+                        <div>
+                          <strong> Taofeek Owolabi</strong>
+
+                          <span class="personal"> Personal </span>
+                        </div>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="bank-info">
+                        <div class="bank-logo zenith">Z</div>
+
+                        <span> Zenith Bank </span>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="account-number">
+                        40483514
+
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                    </td>
+
+                    <td>
+                      Oct 19, 2023
+                      <small>4:25 PM</small>
+                    </td>
+
+                    <td>
+                      <span class="status pending-status"> ● Pending </span>
+                    </td>
+
+                    <td>
+                      <button class="action-button">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr
+                    data-name="Bamidele Ayomide"
+                    data-bank="Fidelity Bank"
+                    data-status="Active"
+                  >
+                    <td>
+                      <div class="beneficiary-info">
+                        <div class="avatar cyan-avatar">B.A</div>
+
+                        <div>
+                          <strong>Bamidele Ayomide </strong>
+
+                          <span class="personal"> Personal </span>
+                        </div>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="bank-info">
+                        <div class="bank-logo fidelity">F</div>
+
+                        <span> Fidelity Bank </span>
+                      </div>
+                    </td>
+
+                    <td>
+                      <div class="account-number">
+                        06789012
+
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                    </td>
+
+                    <td>
+                      Jul 18, 2026
+                      <small>7:45 PM</small>
+                    </td>
+
+                    <td>
+                      <span class="status active-status"> ● Active </span>
+                    </td>
+
+                    <td>
+                      <button class="action-button">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- FOOTER -->
+            <div class="table-footer">
+              <p>Showing beneficiaries</p>
+
+              <div class="pagination">
+                <button>
+                  <i class="fa-solid fa-chevron-left"></i>
                 </button>
 
+                <button class="current">1</button>
+
+                <button>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </button>
+              </div>
             </div>
-
-
-
-            <!-- SUMMARY CARDS -->
-            <div class="summary-cards">
-
-
-                <div class="summary-card">
-
-                    <div class="summary-icon blue">
-                        <i class="fa-solid fa-users"></i>
-                    </div>
-
-                    <div>
-
-                        <p>Total Beneficiaries</p>
-
-                        <h2>12</h2>
-
-                        <span>All your beneficiaries</span>
-
-                    </div>
-
-                </div>
-
-
-
-                <div class="summary-card">
-
-                    <div class="summary-icon green">
-                        <i class="fa-solid fa-user-check"></i>
-                    </div>
-
-                    <div>
-
-                        <p>Active Beneficiaries</p>
-
-                        <h2>10</h2>
-
-                        <span>Ready for transfers</span>
-
-                    </div>
-
-                </div>
-
-
-
-                <div class="summary-card">
-
-                    <div class="summary-icon orange">
-                        <i class="fa-regular fa-clock"></i>
-                    </div>
-
-                    <div>
-
-                        <p>Pending Approvals</p>
-
-                        <h2>2</h2>
-
-                        <span>Awaiting approval</span>
-
-                    </div>
-
-                </div>
-
-
-
-                <div class="summary-card">
-
-                    <div class="summary-icon purple">
-                        <i class="fa-solid fa-shield-halved"></i>
-                    </div>
-
-                    <div>
-
-                        <p>Trusted Beneficiaries</p>
-
-                        <h2>8</h2>
-
-                        <span>Verified & trusted</span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- BENEFICIARIES TABLE -->
-            <section class="beneficiary-container">
-
-
-                <!-- FILTER BAR -->
-                <div class="filter-bar">
-
-
-                    <div class="beneficiary-search">
-
-                        <i class="fa-solid fa-magnifying-glass"></i>
-
-                        <input
-                            type="text"
-                            id="tableSearch"
-                            placeholder="Search beneficiaries..."
-                        >
-
-                    </div>
-
-
-
-                    <select id="bankFilter">
-
-                        <option value="all">
-                            All Banks
-                        </option>
-
-                        <option value="Wema Bank">
-                            Wema Bank
-                        </option>
-
-                        <option value="GTBank">
-                            GTBank
-                        </option>
-
-                        <option value="Access Bank">
-                            Access Bank
-                        </option>
-
-                        <option value="First Bank">
-                            First Bank
-                        </option>
-
-                        <option value="Zenith Bank">
-                            Zenith Bank
-                        </option>
-
-                        <option value="Fidelity Bank">
-                            Fidelity Bank
-                        </option>
-
-                    </select>
-
-
-
-                    <select id="statusFilter">
-
-                        <option value="all">
-                            All Status
-                        </option>
-
-                        <option value="Active">
-                            Active
-                        </option>
-
-                        <option value="Pending">
-                            Pending
-                        </option>
-
-                    </select>
-
-
-
-                    <button class="export-button" id="exportBtn">
-
-                        <i class="fa-solid fa-download"></i>
-
-                        Export List
-
-                    </button>
-
-                </div>
-
-
-
-                <!-- TABLE -->
-                <div class="table-wrapper">
-
-                    <table>
-
-                        <thead>
-
-                            <tr>
-
-                                <th>Beneficiary</th>
-
-                                <th>Bank Details</th>
-
-                                <th>Account Number</th>
-
-                                <th>Date Added</th>
-
-                                <th>Status</th>
-
-                                <th>Actions</th>
-
-                            </tr>
-
-                        </thead>
-
-
-                        <tbody id="beneficiaryTable">
-
-
-                            <tr
-                                data-name="Aanoulwapo Adesina"
-                                data-bank="Wema Bank"
-                                data-status="Active"
-                            >
-
-                                <td>
-
-                                    <div class="beneficiary-info">
-
-                                        <div class="avatar blue-avatar">
-                                            AA
-                                        </div>
-
-                                        <div>
-
-                                            <strong>
-                                                Aanoulwapo Adesina
-                                            </strong>
-
-                                            <span class="personal">
-                                                Personal
-                                            </span>
-
-                                        </div>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="bank-info">
-
-                                        <div class="bank-logo wema">
-                                            W
-                                        </div>
-
-                                        <span>
-                                            Wema Bank
-                                        </span>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="account-number">
-
-                                        0123456789
-
-                                        <i class="fa-regular fa-eye"></i>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    Oct 24, 2023
-                                    <small>2:45 PM</small>
-
-                                </td>
-
-
-                                <td>
-
-                                    <span class="status active-status">
-                                        ● Active
-                                    </span>
-
-                                </td>
-
-
-                                <td>
-
-                                    <button class="action-button">
-                                        <i class="fa-solid fa-ellipsis-vertical"></i>
-                                    </button>
-
-                                </td>
-
-                            </tr>
-
-
-
-                            <tr
-                                data-name="Olamide Ogunleye"
-                                data-bank="GTBank"
-                                data-status="Active"
-                            >
-
-                                <td>
-
-                                    <div class="beneficiary-info">
-
-                                        <div class="avatar green-avatar">
-                                            OO
-                                        </div>
-
-                                        <div>
-
-                                            <strong>
-                                                Olamide Ogunleye
-                                            </strong>
-
-                                            <span class="personal">
-                                                Personal
-                                            </span>
-
-                                        </div>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="bank-info">
-
-                                        <div class="bank-logo gtbank">
-                                            GT
-                                        </div>
-
-                                        <span>
-                                            GTBank
-                                        </span>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="account-number">
-
-                                        0234567890
-
-                                        <i class="fa-regular fa-eye"></i>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    Oct 23, 2023
-                                    <small>9:00 AM</small>
-
-                                </td>
-
-
-                                <td>
-
-                                    <span class="status active-status">
-                                        ● Active
-                                    </span>
-
-                                </td>
-
-
-                                <td>
-
-                                    <button class="action-button">
-                                        <i class="fa-solid fa-ellipsis-vertical"></i>
-                                    </button>
-
-                                </td>
-
-                            </tr>
-
-
-
-                            <tr
-                                data-name="Maryam Farouk"
-                                data-bank="Access Bank"
-                                data-status="Active"
-                            >
-
-                                <td>
-
-                                    <div class="beneficiary-info">
-
-                                        <div class="avatar purple-avatar">
-                                            MF
-                                        </div>
-
-                                        <div>
-
-                                            <strong>
-                                                Maryam Farouk
-                                            </strong>
-
-                                            <span class="business">
-                                                Business
-                                            </span>
-
-                                        </div>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="bank-info">
-
-                                        <div class="bank-logo access">
-                                            A
-                                        </div>
-
-                                        <span>
-                                            Access Bank
-                                        </span>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="account-number">
-
-                                        0345678901
-
-                                        <i class="fa-regular fa-eye"></i>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    Oct 22, 2023
-                                    <small>8:12 PM</small>
-
-                                </td>
-
-
-                                <td>
-
-                                    <span class="status active-status">
-                                        ● Active
-                                    </span>
-
-                                </td>
-
-
-                                <td>
-
-                                    <button class="action-button">
-                                        <i class="fa-solid fa-ellipsis-vertical"></i>
-                                    </button>
-
-                                </td>
-
-                            </tr>
-
-
-
-                            <tr
-                                data-name="Adewale Bello"
-                                data-bank="First Bank"
-                                data-status="Active"
-                            >
-
-                                <td>
-
-                                    <div class="beneficiary-info">
-
-                                        <div class="avatar yellow-avatar">
-                                            AB
-                                        </div>
-
-                                        <div>
-
-                                            <strong>
-                                                Adewale Bello
-                                            </strong>
-
-                                            <span class="personal">
-                                                Personal
-                                            </span>
-
-                                        </div>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="bank-info">
-
-                                        <div class="bank-logo firstbank">
-                                            F
-                                        </div>
-
-                                        <span>
-                                            First Bank
-                                        </span>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="account-number">
-
-                                        0456789012
-
-                                        <i class="fa-regular fa-eye"></i>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    Oct 20, 2023
-                                    <small>10:30 AM</small>
-
-                                </td>
-
-
-                                <td>
-
-                                    <span class="status active-status">
-                                        ● Active
-                                    </span>
-
-                                </td>
-
-
-                                <td>
-
-                                    <button class="action-button">
-                                        <i class="fa-solid fa-ellipsis-vertical"></i>
-                                    </button>
-
-                                </td>
-
-                            </tr>
-
-
-
-                            <tr
-                                data-name="Tunde Kehinde"
-                                data-bank="Zenith Bank"
-                                data-status="Pending"
-                            >
-
-                                <td>
-
-                                    <div class="beneficiary-info">
-
-                                        <div class="avatar pink-avatar">
-                                            TK
-                                        </div>
-
-                                        <div>
-
-                                            <strong>
-                                                Tunde Kehinde
-                                            </strong>
-
-                                            <span class="personal">
-                                                Personal
-                                            </span>
-
-                                        </div>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="bank-info">
-
-                                        <div class="bank-logo zenith">
-                                            Z
-                                        </div>
-
-                                        <span>
-                                            Zenith Bank
-                                        </span>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="account-number">
-
-                                        0567890123
-
-                                        <i class="fa-regular fa-eye"></i>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    Oct 19, 2023
-                                    <small>4:25 PM</small>
-
-                                </td>
-
-
-                                <td>
-
-                                    <span class="status pending-status">
-                                        ● Pending
-                                    </span>
-
-                                </td>
-
-
-                                <td>
-
-                                    <button class="action-button">
-                                        <i class="fa-solid fa-ellipsis-vertical"></i>
-                                    </button>
-
-                                </td>
-
-                            </tr>
-
-
-
-                            <tr
-                                data-name="Nkechi Bamidele"
-                                data-bank="Fidelity Bank"
-                                data-status="Active"
-                            >
-
-                                <td>
-
-                                    <div class="beneficiary-info">
-
-                                        <div class="avatar cyan-avatar">
-                                            NB
-                                        </div>
-
-                                        <div>
-
-                                            <strong>
-                                                Nkechi Bamidele
-                                            </strong>
-
-                                            <span class="personal">
-                                                Personal
-                                            </span>
-
-                                        </div>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="bank-info">
-
-                                        <div class="bank-logo fidelity">
-                                            F
-                                        </div>
-
-                                        <span>
-                                            Fidelity Bank
-                                        </span>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    <div class="account-number">
-
-                                        0678901234
-
-                                        <i class="fa-regular fa-eye"></i>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>
-
-                                    Oct 18, 2023
-                                    <small>7:45 PM</small>
-
-                                </td>
-
-
-                                <td>
-
-                                    <span class="status active-status">
-                                        ● Active
-                                    </span>
-
-                                </td>
-
-
-                                <td>
-
-                                    <button class="action-button">
-                                        <i class="fa-solid fa-ellipsis-vertical"></i>
-                                    </button>
-
-                                </td>
-
-                            </tr>
-
-                        </tbody>
-
-                    </table>
-
-                </div>
-
-
-
-                <!-- FOOTER -->
-                <div class="table-footer">
-
-                    <p>
-                        Showing 1 to 6 of 12 beneficiaries
-                    </p>
-
-
-                    <div class="pagination">
-
-                        <button>
-                            <i class="fa-solid fa-chevron-left"></i>
-                        </button>
-
-                        <button class="current">
-                            1
-                        </button>
-
-                        <button>
-                            2
-                        </button>
-
-                        <button>
-                            <i class="fa-solid fa-chevron-right"></i>
-                        </button>
-
-                    </div>
-
-                </div>
-
-            </section>
-
+          </section>
         </section>
+      </main>
+    </div>
 
-    </main>
+    <!-- ADD BENEFICIARY MODAL -->
 
-</div>
-
-
-<!-- ADD BENEFICIARY MODAL -->
-
-<div
-    class="modal"
-    id="beneficiaryModal"
->
-
-    <div class="modal-content">
-
-        <button
-            class="close-modal"
-            id="closeModal"
-        >
-            ×
-        </button>
+    <div class="modal" id="beneficiaryModal">
+      <div class="modal-content">
+        <button class="close-modal" id="closeModal">×</button>
 
         <h2>Add New Beneficiary</h2>
 
-        <p>
-            Add a beneficiary for faster future transfers.
-        </p>
-
+        <p>Add a beneficiary for faster future transfers.</p>
 
         <form id="beneficiaryForm">
+          <label> Beneficiary Name </label>
 
-            <label>
-                Beneficiary Name
-            </label>
+          <input
+            type="text"
+            id="beneficiaryName"
+            placeholder="Enter full name"
+            required
+          />
 
-            <input
-                type="text"
-                id="beneficiaryName"
-                placeholder="Enter full name"
-                required
-            >
+          <label> Bank </label>
 
+          <select id="beneficiaryBank" required>
+            <option value="">Select Bank</option>
 
-            <label>
-                Bank
-            </label>
+            <option>Wema Bank</option>
 
-            <select id="beneficiaryBank" required>
+            <option>GTBank</option>
 
-                <option value="">
-                    Select Bank
-                </option>
+            <option>Access Bank</option>
 
-                <option>
-                    Wema Bank
-                </option>
+            <option>First Bank</option>
 
-                <option>
-                    GTBank
-                </option>
+            <option>Zenith Bank</option>
 
-                <option>
-                    Access Bank
-                </option>
+            <option>Fidelity Bank</option>
+          </select>
 
-                <option>
-                    First Bank
-                </option>
+          <label> Account Number </label>
 
-                <option>
-                    Zenith Bank
-                </option>
+          <input
+            type="text"
+            id="beneficiaryAccount"
+            placeholder="Enter 10-digit account number"
+            maxlength="10"
+            required
+          />
 
-                <option>
-                    Fidelity Bank
-                </option>
-
-            </select>
-
-
-            <label>
-                Account Number
-            </label>
-
-            <input
-                type="text"
-                id="beneficiaryAccount"
-                placeholder="Enter 10-digit account number"
-                maxlength="10"
-                required
-            >
-
-
-            <button
-                type="submit"
-                class="submit-beneficiary"
-            >
-                Add Beneficiary
-            </button>
-
+          <button type="submit" class="submit-beneficiary">
+            Add Beneficiary
+          </button>
         </form>
-
+      </div>
     </div>
 
-</div>
-    
     <script src="beneficiaries.js"></script>
-</body>
+  </body>
 </html>

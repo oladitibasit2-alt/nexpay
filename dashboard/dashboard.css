@@ -453,6 +453,10 @@ body {
 .add-money .action-icon {
   color: white;
 }
+.action-button a{
+  text-decoration: none;
+  color: black;
+}
 
 /* UPGRADE */
 

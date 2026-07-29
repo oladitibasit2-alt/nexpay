@@ -167,6 +167,7 @@ body {
   padding: 0 35px;
   gap: 25px;
   margin-left: 260px;
+
 }
 
 .search-container {
@@ -253,6 +254,7 @@ body {
 .cards-content {
     padding: 30px;
     margin-left: 260px;
+    width: 89%;
 }
 
 
@@ -432,7 +434,8 @@ body {
 /* ================= VIRTUAL CARD ================= */
 
 .virtual-card {
-    height: 200px;
+    height: 195px;
+    width: 80%;
     border-radius: 18px;
     padding: 20px;
     color: white;
@@ -537,7 +540,8 @@ body {
 /* ================= PHYSICAL CARD ================= */
 
 .physical-card {
-    height: 200px;
+    height: 195px;
+    width: 80%;
     border-radius: 18px;
     padding: 20px;
     color: white;
@@ -588,7 +592,7 @@ body {
 .physical-number {
     position: absolute;
     left: 25px;
-    top: 130px;
+    top: 120px;
     font-size: 17px;
     letter-spacing: 2px;
 }
