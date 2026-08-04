@@ -160,348 +160,364 @@
           </div>
         </header>
 
-         <!-- PAGE TITLE -->
+        <!-- ================= PAGE CONTENT ================= -->
 
-        <section class="page-title">
+<main class="bills-content">
 
-            <h1>Bills Payment</h1>
+    <!-- PAGE HEADER -->
 
-            <p>
-                Pay your everyday bills securely and instantly.
-            </p>
+    <section class="page-header">
 
-        </section>
+        <h1>Bills Payment</h1>
+
+        <p>Pay your everyday bills securely and instantly.</p>
+
+    </section>
 
 
 
-        <!-- SUMMARY -->
+    <!-- ================= SUMMARY CARDS ================= -->
 
-        <section class="summary-grid">
+    <section class="summary-grid">
 
-            <div class="summary-card">
+        <div class="summary-card">
 
-                <div class="summary-icon blue">
-
-                    <i class="fa-solid fa-wallet"></i>
-
-                </div>
-
-                <div>
-
-                    <h5>Today's Payments</h5>
-
-                    <h2>₦15,500</h2>
-
-                    <span>↑ 12.5% vs yesterday</span>
-
-                </div>
-
+            <div class="summary-icon blue">
+                <i class="fa-solid fa-wallet"></i>
             </div>
 
+            <div class="summary-info">
 
+                <h4>Today's Payments</h4>
 
-            <div class="summary-card">
-
-                <div class="summary-icon purple">
-
-                    <i class="fa-regular fa-file-lines"></i>
-
-                </div>
-
-                <div>
-
-                    <h5>Bills Paid</h5>
-
-                    <h2>18</h2>
-
-                    <span>↑ 8.7% vs yesterday</span>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="summary-card">
-
-                <div class="summary-icon green">
-
-                    <i class="fa-regular fa-calendar"></i>
-
-                </div>
-
-                <div>
-
-                    <h5>This Month</h5>
-
-                    <h2>₦245,000</h2>
-
-                    <span>↑ 15.3% vs last month</span>
-
-                </div>
-
-            </div>
-
-        </section>
-
-          <!-- BILL CATEGORY -->
-
-        <section class="category-section">
-
-            <h2>Choose Bill Category</h2>
-
-            <div class="category-grid">
-
-                <div class="category-card active"
-                    data-category="electricity">
-
-                    <div class="icon yellow">
-
-                        <i class="fa-solid fa-bolt"></i>
-
-                    </div>
-
-                    <div>
-
-                        <h3>Electricity</h3>
-
-                        <p>Pay electricity bills easily</p>
-
-                    </div>
-
-                    <i class="fa-solid fa-chevron-right arrow"></i>
-
-                </div>
-
-
-
-                <div class="category-card"
-                    data-category="cable">
-
-                    <div class="icon purple">
-
-                        <i class="fa-solid fa-tv"></i>
-
-                    </div>
-
-                    <div>
-
-                        <h3>Cable TV</h3>
-
-                        <p>DSTV, GOTV & Startimes</p>
-
-                    </div>
-
-                    <i class="fa-solid fa-chevron-right arrow"></i>
-
-                </div>
-
-
-
-                <div class="category-card"
-                    data-category="internet">
-
-                    <div class="icon blue">
-
-                        <i class="fa-solid fa-wifi"></i>
-
-                    </div>
-
-                    <div>
-
-                        <h3>Internet</h3>
-
-                        <p>Internet subscriptions</p>
-
-                    </div>
-
-                    <i class="fa-solid fa-chevron-right arrow"></i>
-
-                </div>
-
-
-
-                <div class="category-card"
-                    data-category="education">
-
-                    <div class="icon green">
-
-                        <i class="fa-solid fa-graduation-cap"></i>
-
-                    </div>
-
-                    <div>
-
-                        <h3>Education</h3>
-
-                        <p>School & Exam fees</p>
-
-                    </div>
-
-                    <i class="fa-solid fa-chevron-right arrow"></i>
-
-                </div>
-
-
-
-                <div class="category-card"
-                    data-category="betting">
-
-                    <div class="icon pink">
-
-                        <i class="fa-solid fa-dice"></i>
-
-                    </div>
-
-                    <div>
-
-                        <h3>Betting</h3>
-
-                        <p>Fund betting wallet</p>
-
-                    </div>
-
-                    <i class="fa-solid fa-chevron-right arrow"></i>
-
-                </div>
-
-
-
-                <div class="category-card"
-                    data-category="insurance">
-
-                    <div class="icon orange">
-
-                        <i class="fa-solid fa-shield-halved"></i>
-
-                    </div>
-
-                    <div>
-
-                        <h3>Insurance</h3>
-
-                        <p>Insurance premium</p>
-
-                    </div>
-
-                    <i class="fa-solid fa-chevron-right arrow"></i>
-
-                </div>
-
-            </div>
-
-        </section>
-        
-         <!-- PAYMENT FORM -->
-
-        <section class="payment-card">
-
-            <form id="billForm">
-
-                <div class="form-grid">
-
-                    <div class="form-group">
-
-                        <label>Bill Category</label>
-
-                        <select id="billCategory">
-
-                            <option>Electricity</option>
-                            <option>Cable TV</option>
-                            <option>Internet</option>
-                            <option>Education</option>
-                            <option>Betting</option>
-                            <option>Insurance</option>
-
-                        </select>
-
-                    </div>
-
-                    <div class="form-group">
-
-                        <label>Service Provider</label>
-
-                        <select id="provider">
-
-                            <option>Select Provider</option>
-
-                        </select>
-
-                    </div>
-
-                    <div class="form-group">
-
-                        <label id="numberLabel">
-
-                            Meter / Account Number
-
-                        </label>
-
-                        <input
-                            type="text"
-                            id="customerNumber"
-                            placeholder="Enter Number"
-                        >
-
-                    </div>
-
-                    <div class="form-group">
-
-                        <label>Amount</label>
-
-                        <input
-                            type="number"
-                            id="amount"
-                            placeholder="₦ Enter amount"
-                        >
-
-                    </div>
-
-                </div>
-
-                <button
-                    class="pay-btn"
-                    type="submit"
-                >
-
-                    Pay Bill
-
-                </button>
-
-            </form>
-
-        </section>
-
-
-
-        <!-- SUCCESS MODAL -->
-
-        <div class="payment-modal" id="paymentModal">
-
-            <div class="modal-box">
-
-                <i class="fa-solid fa-circle-check"></i>
-
-                <h2>Payment Successful</h2>
-
-                <p>
-
-                    Your bill payment has been completed successfully.
-
-                </p>
-
-                <button id="closeModal">
-
-                    Done
-
-                </button>
+                <h2>₦5800</h2>
 
             </div>
 
         </div>
 
-    </main>
+
+
+        <div class="summary-card">
+
+            <div class="summary-icon purple">
+                <i class="fa-regular fa-file-lines"></i>
+            </div>
+
+            <div class="summary-info">
+
+                <h4>Bills Paid</h4>
+
+                <h2>5</h2>
+
+
+            </div>
+
+        </div>
+
+
+
+        <div class="summary-card">
+
+            <div class="summary-icon green">
+                <i class="fa-regular fa-calendar-days"></i>
+            </div>
+
+            <div class="summary-info">
+
+                <h4>This Month</h4>
+
+                <h2>₦45,000</h2>
+
         
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= BILL CATEGORY ================= -->
+
+    <section class="category-section">
+
+        <h2>Choose Bill Category</h2>
+
+        <div class="category-grid">
+
+            <div class="category-card active" data-category="electricity">
+
+                <div class="category-icon yellow">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                </div>
+
+                <div class="category-text">
+
+                    <h3>Electricity</h3>
+
+                    <p>Pay your electricity bills easily</p>
+
+                </div>
+
+                <i class="fa-solid fa-angle-right arrow"></i>
+
+            </div>
+
+
+
+            <div class="category-card" data-category="cable">
+
+                <div class="category-icon purple">
+
+                    <i class="fa-solid fa-tv"></i>
+
+                </div>
+
+                <div class="category-text">
+
+                    <h3>Cable TV</h3>
+
+                    <p>Pay for GOtv, DStv and more</p>
+
+                </div>
+
+                <i class="fa-solid fa-angle-right arrow"></i>
+
+            </div>
+
+
+
+            <div class="category-card" data-category="internet">
+
+                <div class="category-icon blue">
+
+                    <i class="fa-solid fa-wifi"></i>
+
+                </div>
+
+                <div class="category-text">
+
+                    <h3>Internet</h3>
+
+                    <p>Pay your internet subscriptions</p>
+
+                </div>
+
+                <i class="fa-solid fa-angle-right arrow"></i>
+
+            </div>
+
+
+
+            <div class="category-card" data-category="education">
+
+                <div class="category-icon green">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                </div>
+
+                <div class="category-text">
+
+                    <h3>Education</h3>
+
+                    <p>Pay school fees and exam fees</p>
+
+                </div>
+
+                <i class="fa-solid fa-angle-right arrow"></i>
+
+            </div>
+
+
+
+            <div class="category-card" data-category="betting">
+
+                <div class="category-icon pink">
+
+                    <i class="fa-solid fa-dice"></i>
+
+                </div>
+
+                <div class="category-text">
+
+                    <h3>Betting</h3>
+
+                    <p>Fund your betting accounts</p>
+
+                </div>
+
+                <i class="fa-solid fa-angle-right arrow"></i>
+
+            </div>
+
+
+
+            <div class="category-card" data-category="insurance">
+
+                <div class="category-icon orange">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                </div>
+
+                <div class="category-text">
+
+                    <h3>Insurance</h3>
+
+                    <p>Pay your insurance premiums</p>
+
+                </div>
+
+                <i class="fa-solid fa-angle-right arrow"></i>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PAYMENT FORM ================= -->
+
+    <section class="payment-card">
+
+        <form id="billForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Bill Category</label>
+
+                    <select id="billCategory">
+
+                        <option value="">Select category</option>
+
+                        <option>Electricity</option>
+
+                        <option>Cable TV</option>
+
+                        <option>Internet</option>
+
+                        <option>Education</option>
+
+                        <option>Betting</option>
+
+                        <option>Insurance</option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>Service Provider</label>
+
+                    <select id="provider">
+
+                        <option value="">Select provider</option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label id="numberLabel">
+
+                        Meter / Account Number
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customerNumber"
+                        placeholder="Enter meter or account number"
+                    >
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>Amount</label>
+
+                    <div class="amount-box">
+
+                        <span>₦</span>
+
+                        <input
+                            type="number"
+                            id="amount"
+                            placeholder="Enter amount"
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <button
+                type="submit"
+                class="pay-btn"
+            >
+
+                Pay Bill
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+
+    <!-- ================= SUCCESS MODAL ================= -->
+
+    <div
+        class="payment-modal"
+        id="paymentModal"
+    >
+
+        <div class="modal-box">
+
+            <i class="fa-solid fa-circle-check success-icon"></i>
+
+            <h2>Payment Successful</h2>
+
+            <p>
+
+                Your bill payment has been completed successfully.
+
+            </p>
+
+            <button id="closeModal">
+
+                Done
+
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+
+     
     <script src="billspayment.js"></script>
 </body>
 </html>

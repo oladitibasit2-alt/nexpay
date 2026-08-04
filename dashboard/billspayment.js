@@ -101,3 +101,289 @@ toggleBalance.addEventListener(
         );
       }
 
+      /*==================================
+ELEMENTS
+==================================*/
+
+const categoryCards = document.querySelectorAll(".category-card");
+const categorySelect = document.getElementById("billCategory");
+const providerSelect = document.getElementById("provider");
+const numberLabel = document.getElementById("numberLabel");
+const customerNumber = document.getElementById("customerNumber");
+
+const billForm = document.getElementById("billForm");
+const paymentModal = document.getElementById("paymentModal");
+const closeModal = document.getElementById("closeModal");
+
+
+/*==================================
+SERVICE PROVIDERS
+==================================*/
+
+const providers = {
+
+    Electricity: [
+        "IKEDC",
+        "EKEDC",
+        "AEDC",
+        "IBEDC",
+        "KEDCO"
+    ],
+
+    "Cable TV": [
+        "GOtv",
+        "DStv",
+        "Startimes"
+    ],
+
+    Internet: [
+        "Spectranet",
+        "Smile",
+        "MTN Fibre",
+        "Airtel Fibre"
+    ],
+
+    Education: [
+        "WAEC",
+        "JAMB",
+        "NECO",
+        "School Fees"
+    ],
+
+    Betting: [
+        "Bet9ja",
+        "SportyBet",
+        "1xBet",
+        "BetKing"
+    ],
+
+    Insurance: [
+        "AXA Mansard",
+        "Leadway",
+        "AIICO",
+        "Cornerstone"
+    ]
+
+};
+
+
+/*==================================
+ACCOUNT LABELS
+==================================*/
+
+const labels = {
+
+    Electricity: "Meter Number",
+
+    "Cable TV": "Smart Card Number",
+
+    Internet: "Customer ID",
+
+    Education: "Registration Number",
+
+    Betting: "User ID",
+
+    Insurance: "Policy Number"
+
+};
+
+
+/*==================================
+LOAD PROVIDERS
+==================================*/
+
+function loadProviders(category){
+
+    providerSelect.innerHTML =
+        '<option value="">Select provider</option>';
+
+    providers[category].forEach(function(provider){
+
+        const option =
+            document.createElement("option");
+
+        option.value = provider;
+
+        option.textContent = provider;
+
+        providerSelect.appendChild(option);
+
+    });
+
+}
+
+
+/*==================================
+UPDATE LABEL
+==================================*/
+
+function updateInput(category){
+
+    numberLabel.textContent =
+        labels[category];
+
+    customerNumber.placeholder =
+        "Enter " + labels[category];
+
+}
+
+
+/*==================================
+CATEGORY CARD CLICK
+==================================*/
+
+categoryCards.forEach(function(card){
+
+    card.addEventListener("click", function(){
+
+        categoryCards.forEach(function(item){
+
+            item.classList.remove("active");
+
+        });
+
+        card.classList.add("active");
+
+        const category =
+            card.querySelector("h3").textContent;
+
+        categorySelect.value =
+            category;
+
+        loadProviders(category);
+
+        updateInput(category);
+
+    });
+
+});
+
+
+/*==================================
+CATEGORY DROPDOWN
+==================================*/
+
+categorySelect.addEventListener(
+    "change",
+    function(){
+
+        if(categorySelect.value === "")
+            return;
+
+        loadProviders(categorySelect.value);
+
+        updateInput(categorySelect.value);
+
+        categoryCards.forEach(function(card){
+
+            card.classList.remove("active");
+
+            if(
+                card.querySelector("h3").textContent ===
+                categorySelect.value
+            ){
+
+                card.classList.add("active");
+
+            }
+
+        });
+
+    }
+);
+
+
+/*==================================
+PAY BILL
+==================================*/
+
+billForm.addEventListener(
+    "submit",
+    function(event){
+
+        event.preventDefault();
+
+        const category =
+            categorySelect.value;
+
+        const provider =
+            providerSelect.value;
+
+        const number =
+            customerNumber.value.trim();
+
+        const amount =
+            document
+            .getElementById("amount")
+            .value;
+
+        if(
+            category === "" ||
+            provider === "" ||
+            number === "" ||
+            amount === ""
+        ){
+
+            alert("Please complete all fields.");
+
+            return;
+
+        }
+
+        paymentModal.classList.add("show");
+
+    }
+);
+
+
+/*==================================
+CLOSE MODAL
+==================================*/
+
+closeModal.addEventListener(
+    "click",
+    function(){
+
+        paymentModal.classList.remove("show");
+
+        billForm.reset();
+
+        providerSelect.innerHTML =
+            '<option value="">Select provider</option>';
+
+        numberLabel.textContent =
+            "Meter / Account Number";
+
+        customerNumber.placeholder =
+            "Enter meter or account number";
+
+        categoryCards.forEach(function(card){
+
+            card.classList.remove("active");
+
+        });
+
+        categoryCards[0].classList.add("active");
+
+    }
+);
+
+
+/*==================================
+DEFAULT PAGE
+==================================*/
+
+window.addEventListener(
+    "load",
+    function(){
+
+        categorySelect.value =
+            "Electricity";
+
+        loadProviders("Electricity");
+
+        updateInput("Electricity");
+
+    }
+);
+

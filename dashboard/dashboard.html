@@ -1,454 +1,1020 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NexPay Dashboard</title>
-    <link rel="stylesheet" href="dashboard.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
-  </head>
 
-  <body>
-    <div class="dashboard-container">
-      <!-- SIDEBAR -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexPay Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" />
+</head>
 
-      <aside class="sidebar" id="sidebar">
-        <div class="logo-container">
-        <img src="/images/nexpay-logo.png.png" alt="">
+<body>
+  <div class="dashboard-container">
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+      <div class="logo-container">
+        <img src="/images/nexpay-logo.png.png" alt="" />
+      </div>
+
+      <!-- SIDEBAR BALANCE -->
+
+      <div class="balance-section">
+        <p>Available Balance</p>
+
+        <div class="balance-row">
+          <h2 id="accountBalance">₦142,580.42</h2>
+
+          <i class="fa-solid fa-eye" id="toggleBalance"></i>
+        </div>
+      </div>
+
+      <!-- NAVIGATION -->
+
+      <nav class="sidebar-navigation">
+        <a href="dashboard.html" class="nav-item active">
+          <span class="nav-icon">
+            <i class="fa-solid fa-gauge-high"></i>
+          </span>
+          <span>Dashboard</span>
+        </a>
+
+        <a href="accounts.html" class="nav-item">
+          <span class="nav-icon">
+            <i class="fa-solid fa-building-columns"></i>
+          </span>
+          <span>Account</span>
+        </a>
+
+        <a href="transactions.html" class="nav-item">
+          <span class="nav-icon">
+            <i class="fa-solid fa-scroll"></i>
+          </span>
+          <span>Transactions</span>
+        </a>
+
+        <a href="cards.html" class="nav-item">
+          <span class="nav-icon">
+            <i class="fa-regular fa-credit-card"></i>
+          </span>
+          <span>Cards</span>
+        </a>
+
+        <a href="beneficiaries.html" class="nav-item">
+          <span class="nav-icon">
+            <i class="fa-regular fa-circle-user"></i>
+          </span>
+          <span>Beneficiaries</span>
+        </a>
+
+        <a href="airtime&data.html" class="nav-item">
+          <span class="nav-icon">
+            <i class="fa-solid fa-mobile"></i>
+          </span>
+          <span>Airtime & Data</span>
+        </a>
+
+        <a href="billspayment.html" class="nav-item">
+          <span class="nav-icon">
+            <i class="fa-solid fa-file-invoice"></i>
+          </span>
+          <span>Bills Payment</span>
+        </a>
+
+        <a href="savings.html" class="nav-item">
+          <span class="nav-icon">
+            <i class="fa-solid fa-piggy-bank"></i>
+          </span>
+          <span>Savings</span>
+        </a>
+      </nav>
+
+      <!-- SIDEBAR BOTTOM -->
+
+      <div class="sidebar-bottom">
+        <a href="settings.html" class="nav-item">
+          <span class="nav-icon"><i class="fa-solid fa-gear"></i></span>
+          <span>Settings</span>
+        </a>
+
+        <button class="logout-button" id="logoutBtn">
+          <span><i class="fa-solid fa-arrow-right-from-bracket"></i></span>
+          <span>Log out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+      <!-- TOP HEADER -->
+
+      <header class="top-header">
+        <button class="mobile-menu" id="menuBtn">☰</button>
+
+        <!-- SEARCH -->
+
+        <div class="search-container">
+          <span class="search-icon"> ⌕ </span>
+
+          <input type="text" id="searchInput" placeholder="Search transactions, bills, beneficiaries..." />
         </div>
 
-        <!-- SIDEBAR BALANCE -->
+        <!-- USER AREA -->
 
-        <div class="balance-section">
+        <div class="header-user">
+          <div class="notification">
+            <i class="fa-regular fa-bell"></i>
+            <span class="notification-count"> 3 </span>
+          </div>
 
-    <p>Available Balance</p>
+          <div class="user-avatar">
+            <span id="userInitial"> AT </span>
+          </div>
 
-    <div class="balance-row">
+          <div class="user-details">
+            <strong id="userName"> ADEOLA T. </strong>
+            <span> Registered Member. </span>
+          </div>
+        </div>
+      </header>
 
-        <h2 id="accountBalance">
-            ₦142,580.42
-        </h2>
+      <!-- DASHBOARD CONTENT -->
 
-        <i
-            class="fa-solid fa-eye"
-            id="toggleBalance"
-        ></i>
+      <section class="dashboard-content">
+        <!-- TOP SECTION -->
+
+        <div class="top-dashboard-grid">
+          <!-- BALANCE CARD -->
+
+          <div class="balance-card">
+            <div class="balance-content">
+              <p class="card-label">Total Balance</p>
+
+              <div class="total-balance-row">
+                <h1 id="totalBalance">₦142,580.42</h1>
+                <span class="eye-icon">
+                  <i class="fa-regular fa-eye" id="toggleTotalBalance"></i>
+                </span>
+
+                <span class="percentage"> +2.4% </span>
+              </div>
+
+              <div class="account-information">
+                <div>
+                  <span> Account Number </span>
+
+                  <strong> 0442 •••• •••• 9812 </strong>
+                </div>
+
+                <div class="divider"></div>
+
+                <div>
+                  <span> Account Type </span>
+
+                  <strong>
+                    NexPay Savings
+                    <small>NGN</small>
+                  </strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="balance-decoration">
+              <span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="130" height="130" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-wallet-icon lucide-wallet">
+                  <path
+                    d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />
+                  <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
+                </svg></span>
+            </div>
+          </div>
+
+          <!-- VIRTUAL CARD SECTION -->
+
+          <div class="virtual-card-section">
+            <div class="virtual-card-header">
+              <h3>My Virtual Card</h3>
+            </div>
+
+            <!-- IMAGE SPACE -->
+
+            <div class="virtual-card-image-container">
+              <img src="/images/virtual-card.png.png" alt="NexPay Virtual Card" class="virtual-card-image"
+                id="virtualCardImage" />
+            </div>
+          </div>
+        </div>
+
+        <!-- QUICK ACTIONS -->
+
+        <section class="quick-actions">
+          <div class="quick-actions-grid">
+            <!-- <button class="action-button send-money">
+                <span class="action-icon"><i class="fa-solid fa-paper-plane"></i></span>
+
+                <span> Send Money </span>
+              </button> -->
+
+            <button class="send-money-btn" popovertarget="quickTransfer">
+             <span class="action-icon"> <i class="fa-solid fa-paper-plane"></i></span>
+
+              <span>Send Money</span>
+            </button>
+
+            <!-- <button class="action-button add-money">
+              <span class="action-icon">
+                <i class="fa-solid fa-circle-plus"></i></span>
+
+              <span>
+                <a href="addmoney.html" style="color: white">Add Money</a>
+              </span>
+            </button> -->
+
+            <button
+    class="add-money-btn"
+    popovertarget="addMoneyPopover">
+
+      <span class="action-icon">
+                <i class="fa-solid fa-circle-plus"></i></span>
+
+              <span>
+
+    <span>Add Money</span>
+
+</button>
+
+            <button class="action-button">
+              <span class="action-icon"><i class="fa-solid fa-mobile-screen"></i></span>
+
+              <span> <a href="airtime&data.html">Buy Airtime</a> </span>
+            </button>
+
+            <button class="action-button">
+              <span class="action-icon">
+                <i class="fa-regular fa-file-lines"></i>
+              </span>
+
+              <span> <a href="billspayment.html">Pay Bills</a> </span>
+            </button>
+
+            <!-- UPGRADE CARD -->
+
+            <div class="upgrade-card">
+              <div>
+                <h2>
+                  Upgrade to Elite
+
+                  <span> New </span>
+                </h2>
+
+                <p>
+                  Get 5% cashback on all travel and access to exclusive
+                  concierge service.
+                </p>
+
+                <button>Learn More</button>
+              </div>
+
+              <div class="upgrade-icon">
+                <i class="fa-solid fa-crown"></i>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- LOWER CONTENT -->
+
+        <div class="lower-dashboard-grid">
+          <!-- RECENT TRANSACTIONS -->
+
+          <section class="transactions-section">
+            <div class="section-header">
+              <h2>Recent Transactions</h2>
+
+              <a href="transactions.html"> View All </a>
+            </div>
+
+            <!-- TRANSACTION 1 -->
+
+            <div class="transaction-item">
+              <div class="transaction-details">
+                <div class="transaction-icon shopping">🛒</div>
+
+                <div>
+                  <strong> Jumia Online Shopping </strong>
+
+                  <p>Jul 24, 2026 • 2:45 PM</p>
+                </div>
+              </div>
+
+              <div class="transaction-amount expense">
+                <strong> -₦21,750.00 </strong>
+
+                <span> Shopping </span>
+              </div>
+            </div>
+
+            <!-- TRANSACTION 2 -->
+
+            <div class="transaction-item">
+              <div class="transaction-details">
+                <div class="transaction-icon income-icon">
+                  <i class="fa-solid fa-briefcase"></i>
+                </div>
+
+                <div>
+                  <strong> Salary from Gigstech Ltd. </strong>
+
+                  <p>Jul 23, 2026 • 9:00 AM</p>
+                </div>
+              </div>
+
+              <div class="transaction-amount income">
+                <strong> +₦250,000.00 </strong>
+
+                <span> Income </span>
+              </div>
+            </div>
+
+            <!-- TRANSACTION 3 -->
+
+            <div class="transaction-item">
+              <div class="transaction-details">
+                <div class="transaction-icon dining">🍴</div>
+
+                <div>
+                  <strong> Domino's Pizza </strong>
+
+                  <p>Jul 22, 2026 • 8:12 PM</p>
+                </div>
+              </div>
+
+              <div class="transaction-amount expense">
+                <strong> -₦8,500.00 </strong>
+
+                <span> Dining </span>
+              </div>
+            </div>
+
+            <!-- TRANSACTION 4 -->
+
+            <div class="transaction-item">
+              <div class="transaction-details">
+                <div class="transaction-icon utility">⚡</div>
+
+                <div>
+                  <strong> Ibadan Electricity </strong>
+
+                  <p>Jul 20, 2026 • 10:30 AM</p>
+                </div>
+              </div>
+
+              <div class="transaction-amount expense">
+                <strong> -₦15,620.10 </strong>
+
+                <span> Utilities </span>
+              </div>
+            </div>
+          </section>
+
+          <!-- RIGHT COLUMN -->
+
+          <aside class="right-dashboard-column">
+            <!-- SPENDING OVERVIEW -->
+
+            <div class="spending-card">
+              <div class="spending-header">
+                <h3>Spending Overview</h3>
+
+                <span> This Month </span>
+              </div>
+
+              <div class="spending-content">
+                <div class="donut-chart">
+                  <div>
+                    <strong> ₦78,450 </strong>
+
+                    <span> Total Spent </span>
+                  </div>
+                </div>
+
+                <div class="spending-list">
+                  <div>
+                    <span class="blue-dot"></span>
+
+                    Shopping
+
+                    <strong> ₦32,500 </strong>
+                  </div>
+
+                  <div>
+                    <span class="orange-dot"></span>
+
+                    Bills
+
+                    <strong> ₦18,300 </strong>
+                  </div>
+
+                  <div>
+                    <span class="green-dot"></span>
+
+                    Transport
+
+                    <strong> ₦12,150 </strong>
+                  </div>
+
+                  <div>
+                    <span class="purple-dot"></span>
+
+                    Others
+
+                    <strong> ₦15,500 </strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- REFER AND EARN -->
+
+            <div class="refer-card">
+              <div>
+                <h2>Refer & Earn</h2>
+
+                <p>Invite friends and earn up to ₦5,000</p>
+
+                <button>Refer Now</button>
+              </div>
+
+              <div class="gift-icon">🎁</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+
+            <!--=========================================
+    QUICK TRANSFER POPOVER
+==========================================-->
+
+<div id="quickTransfer" popover class="quick-transfer-popover" >
+
+    <!-- Header -->
+
+    <div class="popover-header">
+
+        <h2>Quick Transfer</h2>
+
+        <button
+            class="close-popover"
+            popovertarget="quickTransfer"
+            popovertargetaction="hide">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+
+    <!-- Form -->
+
+    <form id="quickTransferForm">
+
+        <!-- Bank -->
+
+        <div class="form-group">
+
+            <label>Bank</label>
+
+            <select id="quickBank">
+
+                <option value="">Select Bank</option>
+
+                <option>Access Bank</option>
+
+                <option>GTBank</option>
+
+                <option>UBA</option>
+
+                <option>Zenith Bank</option>
+
+                <option>First Bank</option>
+
+                <option>Opay</option>
+
+                <option>Moniepoint</option>
+
+                <option>Palmpay</option>
+
+            </select>
+
+        </div>
+
+
+
+        <!-- Account Number -->
+
+        <div class="form-group">
+
+            <label>Account Number</label>
+
+            <div class="input-icon">
+
+                <input
+                    type="text"
+                    id="quickAccount"
+                    maxlength="10"
+                    placeholder="0123456789">
+
+                <i
+                    class="fa-solid fa-circle-check verified"
+                    id="verifyIcon">
+
+                </i>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Account Name -->
+
+        <div class="form-group">
+
+            <label>Account Name</label>
+
+            <input
+                type="text"
+                id="quickAccountName"
+                placeholder="Verified account name"
+                readonly>
+
+        </div>
+
+
+
+        <!-- Amount -->
+
+        <div class="form-group">
+
+            <label>Amount</label>
+
+            <input
+                type="number"
+                id="quickAmount"
+                placeholder="₦ Enter Amount">
+
+        </div>
+
+
+
+        <!-- Transaction PIN -->
+
+        <div class="form-group">
+
+            <label>Transaction PIN</label>
+
+            <div class="input-icon">
+
+                <input
+                    type="password"
+                    maxlength="4"
+                    id="quickPin"
+                    placeholder="••••">
+
+                <i
+                    class="fa-solid fa-eye"
+                    id="toggleQuickPin">
+
+                </i>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Save Beneficiary -->
+
+        <!-- <div class="save-beneficiary">
+
+            <input
+                type="checkbox"
+                id="saveBeneficiary">
+
+            <label for="saveBeneficiary">
+
+                Save Beneficiary
+
+            </label>
+
+        </div> -->
+
+
+
+        <!-- Button -->
+
+        <button
+            type="submit"
+            class="transfer-btn">
+
+            
+
+            
+              <i class="fa-solid fa-paper-plane"></i>
+              Send Money
+
+        </button>
+
+    </form>
+
+ </div>
+
+ <!--=========================================
+    SUCCESS MODAL
+==========================================-->
+
+<div class="transfer-success" id="transferSuccess">
+
+    <div class="success-card">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <h2>Transfer Successful</h2>
+
+        <p>
+
+            Your transfer has been completed successfully.
+
+        </p>
+
+        <button
+            type="button"
+            id="closeSuccess">
+
+            Done
+
+        </button>
 
     </div>
 
 </div>
 
 
-        <!-- NAVIGATION -->
-
-        <nav class="sidebar-navigation">
-
-    <a href="dashboard.html" class="nav-item active ">
-        <span class="nav-icon">
-            <i class="fa-solid fa-gauge-high"></i>
-        </span>
-        <span>Dashboard</span>
-    </a>
-
-    <a href="accounts.html" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-solid fa-building-columns"></i>
-        </span>
-        <span>Account</span>
-    </a>
-
-    <a href="transactions.html" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-solid fa-scroll"></i>
-        </span>
-        <span>Transactions</span>
-    </a>
-
-    <a href="cards.html" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-regular fa-credit-card"></i>
-        </span>
-        <span>Cards</span>
-    </a>
-
-    <a href="beneficiaries.html" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-regular fa-circle-user"></i>
-        </span>
-        <span>Beneficiaries</span>
-    </a>
-
-    <a href="airtime&data.html" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-solid fa-mobile"></i>
-        </span>
-        <span>Airtime & Data</span>
-    </a>
-
-    <a href="billspayment.html" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-solid fa-file-invoice"></i>
-        </span>
-        <span>Bills Payment</span>
-    </a>
-
-    <a href="savings.html" class="nav-item">
-        <span class="nav-icon">
-            <i class="fa-solid fa-piggy-bank"></i>
-        </span>
-        <span>Savings</span>
-    </a>
 
 
-</nav>
+<!--=========================================
+    ADD MONEY POPOVER
+==========================================-->
 
-        <!-- SIDEBAR BOTTOM -->
+<div id="addMoneyPopover" popover class="add-money-popover">
 
-        <div class="sidebar-bottom">
-          
+    <!-- Header -->
 
-          <a href="settings.html" class="nav-item">
-            <span class="nav-icon"><i class="fa-solid fa-gear"></i></span>
-            <span>Settings</span>
-          </a>
+    <div class="popover-header">
+
+        <h2>Add Money</h2>
+
+        <button
+            type="button"
+            class="close-popover"
+            popovertarget="addMoneyPopover"
+            popovertargetaction="hide">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
 
 
-          <button class="logout-button" id="logoutBtn">
-            <span><i class="fa-solid fa-arrow-right-from-bracket"></i></span>
-            <span>Log out</span>
-          </button>
+
+    <!-- Form -->
+
+    <form id="addMoneyForm">
+
+        <!-- Funding Method -->
+
+        <div class="form-group">
+
+            <label>Choose Funding Method</label>
+
+            <div class="funding-methods">
+
+                <!-- Bank Transfer -->
+
+                <div class="method-card active" data-method="bank">
+
+                    <input
+                        type="radio"
+                        name="fundingMethod"
+                        checked>
+
+                    <div class="method-icon">
+
+                        <i class="fa-solid fa-building-columns"></i>
+
+                    </div>
+
+                    <div class="method-text">
+
+                        <h4>Bank Transfer</h4>
+
+                        <p>Fund via bank transfer</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Debit Card -->
+
+                <div class="method-card" data-method="card">
+
+                    <input
+                        type="radio"
+                        name="fundingMethod">
+
+                    <div class="method-icon">
+
+                        <i class="fa-regular fa-credit-card"></i>
+
+                    </div>
+
+                    <div class="method-text">
+
+                        <h4>Debit Card</h4>
+
+                        <p>Fund using your debit card</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
         </div>
-      </aside>
 
-      <!-- MAIN CONTENT -->
 
-      <main class="main-content">
-        <!-- TOP HEADER -->
 
-        <header class="top-header">
-          <button class="mobile-menu" id="menuBtn">☰</button>
+        <!-- Amount -->
 
-          <!-- SEARCH -->
+        <div class="form-group">
 
-          <div class="search-container">
-            <span class="search-icon"> ⌕ </span>
+            <label>Amount</label>
 
             <input
-              type="text"
-              id="searchInput"
-              placeholder="Search transactions, bills, beneficiaries..."
-            />
-          </div>
+                type="number"
+                id="fundAmount"
+                placeholder="₦ Enter Amount">
 
-          <!-- USER AREA -->
+        </div>
 
-          <div class="header-user">
-            <div class="notification">
-              <i class="fa-regular fa-bell"></i>
-              <span class="notification-count"> 3 </span>
-            </div>
 
-            <div class="user-avatar">
-              <span id="userInitial"> AT </span>
-            </div>
 
-            <div class="user-details">
-              <strong id="userName"> ADEOLA T. </strong>
-              <span> Registered Member. </span>
-            </div>
+        <!-- Transaction PIN -->
 
-          </div>
-        </header>
+        <div class="form-group">
 
-        <!-- DASHBOARD CONTENT -->
+            <label>Transaction PIN</label>
 
-        <section class="dashboard-content">
-          <!-- TOP SECTION -->
+            <div class="input-icon">
 
-          <div class="top-dashboard-grid">
-            <!-- BALANCE CARD -->
+                <input
+                    type="password"
+                    maxlength="4"
+                    id="fundPin"
+                    placeholder="••••">
 
-            <div class="balance-card">
-              <div class="balance-content">
-                <p class="card-label">Total Balance</p>
+                <i
+                    class="fa-solid fa-eye"
+                    id="toggleFundPin">
 
-                <div class="total-balance-row">
-                  <h1 id="totalBalance">₦142,580.42</h1>
-                  <span class="eye-icon"> <i class="fa-regular fa-eye"  id="toggleTotalBalance"></i> </span>
-
-                  <span class="percentage"> +2.4% </span>
-                </div>
-
-                <div class="account-information">
-                  <div>
-                    <span> Account Number </span>
-
-                    <strong> 0442 •••• •••• 9812 </strong>
-                  </div>
-
-                  <div class="divider"></div>
-
-                  <div>
-                    <span> Account Type </span>
-
-                    <strong>
-                      NexPay Savings
-                      <small>NGN</small>
-                    </strong>
-                  </div>
-                </div>
-              </div>
-
-              <div class="balance-decoration">
-                <span> <svg xmlns="http://www.w3.org/2000/svg" width="130" height="130" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallet-icon lucide-wallet"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span>
-              </div>
-            </div>
-
-            <!-- VIRTUAL CARD SECTION -->
-
-            <div class="virtual-card-section">
-              <div class="virtual-card-header">
-                <h3>My Virtual Card</h3>
-              </div>
-
-              <!-- IMAGE SPACE -->
-
-              <div class="virtual-card-image-container">
-                <img
-                  src="/images/virtual-card.png.png"
-                  alt="NexPay Virtual Card"
-                  class="virtual-card-image"
-                  id="virtualCardImage"
-                />
-              </div>
-            </div>
-          </div>
-
-          <!-- QUICK ACTIONS -->
-
-          <section class="quick-actions">
-            
-            <div class="quick-actions-grid">
-              <button class="action-button send-money">
-                <span class="action-icon"><i class="fa-solid fa-paper-plane"></i></span>
-
-                <span> Send Money </span>
-              </button>
-
-              <button class="action-button add-money">
-                <span class="action-icon"> <i class="fa-solid fa-circle-plus"></i></span>
-
-                <span> Add Money </span>
-              </button>
-
-              <button class="action-button">
-                <span class="action-icon"><i class="fa-solid fa-mobile-screen"></i></span>
-
-                <span> <a href="airtime&data.html">Buy Airtime</a> </span>
-              </button>
-
-              <button class="action-button">
-                <span class="action-icon"> <i class="fa-regular fa-file-lines"></i> </span>
-
-                <span> Pay Bills </span>
-              </button>
-              
-              <!-- UPGRADE CARD -->
-
-              <div class="upgrade-card">
-                <div>
-                  <h2>
-                    Upgrade to Elite
-
-                    <span> New </span>
-                  </h2>
-
-                  <p>
-                    Get 5% cashback on all travel and access to exclusive
-                    concierge service.
-                  </p>
-
-                  <button>Learn More</button>
-                </div>
-
-                <div class="upgrade-icon"><i class="fa-solid fa-crown"></i></div>
-              </div>
+                </i>
 
             </div>
-          </section>
 
-          <!-- LOWER CONTENT -->
+        </div>
 
-          <div class="lower-dashboard-grid">
-            <!-- RECENT TRANSACTIONS -->
 
-            <section class="transactions-section">
-              <div class="section-header">
-                <h2>Recent Transactions</h2>
 
-                <a href="transactions.html">
-                            View All
-                        </a>
-                
-              </div>
+        <!-- Continue -->
 
-              <!-- TRANSACTION 1 -->
+        <button
+            type="submit"
+            class="continue-btn">
 
-              <div class="transaction-item">
-                <div class="transaction-details">
-                  <div class="transaction-icon shopping">🛒</div>
+            Continue
 
-                  <div>
-                    <strong> Jumia Online Shopping </strong>
+        </button>
 
-                    <p>Jul 24, 2026 • 2:45 PM</p>
-                  </div>
-                </div>
+    </form>
 
-                <div class="transaction-amount expense">
-                  <strong> -₦21,750.00 </strong>
+</div>
 
-                  <span> Shopping </span>
-                </div>
-              </div>
 
-              <!-- TRANSACTION 2 -->
 
-              <div class="transaction-item">
-                <div class="transaction-details">
-                  <div class="transaction-icon income-icon"><i class="fa-solid fa-briefcase"></i></div>
+<!--=========================================
+    BANK TRANSFER MODAL
+==========================================-->
 
-                  <div>
-                    <strong> Salary from Gigstech Ltd. </strong>
+<div id="bankTransferModal" class="funding-modal">
 
-                    <p>Jul 23, 2026 • 9:00 AM</p>
-                  </div>
-                </div>
+    <div class="funding-card">
 
-                <div class="transaction-amount income">
-                  <strong> +₦250,000.00 </strong>
+        <div class="funding-header">
 
-                  <span> Income </span>
-                </div>
-              </div>
+            <h2>Fund via Bank Transfer</h2>
 
-              <!-- TRANSACTION 3 -->
+            <button
+                type="button"
+                id="closeBankModal">
 
-              <div class="transaction-item">
-                <div class="transaction-details">
-                  <div class="transaction-icon dining">🍴</div>
+                <i class="fa-solid fa-xmark"></i>
 
-                  <div>
-                    <strong> Domino's Pizza </strong>
+            </button>
 
-                    <p>Jul 22, 2026 • 8:12 PM</p>
-                  </div>
-                </div>
+        </div>
 
-                <div class="transaction-amount expense">
-                  <strong> -₦8,500.00 </strong>
+        <div class="funding-body">
 
-                  <span> Dining </span>
-                </div>
-              </div>
+            <div class="bank-detail">
 
-              <!-- TRANSACTION 4 -->
+                <span>Bank</span>
 
-              <div class="transaction-item">
-                <div class="transaction-details">
-                  <div class="transaction-icon utility">⚡</div>
+                <strong>Opay Mfb</strong>
 
-                  <div>
-                    <strong> Ibadan Electricity </strong>
+            </div>
 
-                    <p>Jul 20, 2026 • 10:30 AM</p>
-                  </div>
-                </div>
+            <div class="bank-detail">
 
-                <div class="transaction-amount expense">
-                  <strong> -₦15,620.10 </strong>
+                <span>Account Number</span>
 
-                  <span> Utilities </span>
-                </div>
-              </div>
-            </section>
+                <strong id="virtualAccount">
 
-            <!-- RIGHT COLUMN -->
+                    7053317620
 
-            <aside class="right-dashboard-column">
-              
-              <!-- SPENDING OVERVIEW -->
+                </strong>
 
-              <div class="spending-card">
-                <div class="spending-header">
-                  <h3>Spending Overview</h3>
+                <button
+                    type="button"
+                    id="copyAccount">
 
-                  <span> This Month </span>
-                </div>
+                    <i class="fa-regular fa-copy"></i>
 
-                <div class="spending-content">
-                  <div class="donut-chart">
-                    <div>
-                      <strong> ₦78,450 </strong>
+                </button>
 
-                      <span> Total Spent </span>
-                    </div>
-                  </div>
+            </div>
 
-                  <div class="spending-list">
-                    <div>
-                      <span class="blue-dot"></span>
+            <div class="bank-detail">
 
-                      Shopping
+                <span>Account Name</span>
 
-                      <strong> ₦32,500 </strong>
-                    </div>
+                <strong>NexPay Wallet</strong>
 
-                    <div>
-                      <span class="orange-dot"></span>
+            </div>
 
-                      Bills
+            <div class="bank-detail">
 
-                      <strong> ₦18,300 </strong>
-                    </div>
+                <span>Amount</span>
 
-                    <div>
-                      <span class="green-dot"></span>
+                <strong id="bankAmount">
 
-                      Transport
+                    ₦0
 
-                      <strong> ₦12,150 </strong>
-                    </div>
+                </strong>
 
-                    <div>
-                      <span class="purple-dot"></span>
+            </div>
 
-                      Others
+            <div class="payment-info">
 
-                      <strong> ₦15,500 </strong>
-                    </div>
-                  </div>
-                </div>
-              </div>
+                Waiting for payment...
 
-              <!-- REFER AND EARN -->
+            </div>
 
-              <div class="refer-card">
-                <div>
-                  <h2>Refer & Earn</h2>
+            <button
+                type="button"
+                id="paymentReceived">
 
-                  <p>Invite friends and earn up to ₦5,000</p>
+                I Have Paid
 
-                  <button>Refer Now</button>
-                </div>
+            </button>
 
-                <div class="gift-icon">🎁</div>
-              </div>
-            </aside>
-          </div>
-        </section>
-      </main>
+        </div>
+
     </div>
-    <script src="dashboard.js"></script>
-  </body>
+
+</div>
+
+
+
+<!--=========================================
+    CARD PAYMENT MODAL
+==========================================-->
+
+<div id="cardPaymentModal" class="funding-modal">
+
+    <div class="funding-card">
+
+        <div class="funding-header">
+
+            <h2>Pay with Debit Card</h2>
+
+            <button
+                type="button"
+                id="closeCardModal">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <form id="cardForm">
+
+            <input
+                type="text"
+                placeholder="Card Number">
+
+            <div class="card-row">
+
+                <input
+                    type="text"
+                    placeholder="MM / YY">
+
+                <input
+                    type="password"
+                    placeholder="CVV">
+
+            </div>
+
+            <input
+                type="text"
+                placeholder="Card Holder Name">
+
+            <button
+                type="submit">
+
+                Pay Now
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<!--=========================================
+    SUCCESS MODAL
+==========================================-->
+
+<div id="fundSuccess" class="funding-modal">
+
+    <div class="success-card">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <h2>Wallet Funded</h2>
+
+        <h1 id="successAmount">
+
+            ₦0
+
+        </h1>
+
+        <p>
+
+            Money has been added successfully.
+
+        </p>
+
+        <button
+            type="button"
+            id="finishFunding">
+
+            Done
+
+        </button>
+
+    </div>
+
+</div>
+
+
+  <script src="dashboard.js"></script>
+</body>
+
 </html>

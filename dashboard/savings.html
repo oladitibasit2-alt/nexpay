@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,9 +8,10 @@
     <link rel="stylesheet" href="savings.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
 </head>
+
 <body>
-    
-     <div class="dashboard-container">
+
+    <div class="dashboard-container">
         <!-- SIDEBAR -->
 
         <aside class="sidebar" id="sidebar">
@@ -151,7 +153,418 @@
                     </div>
                 </div>
             </header>
-  
-    <script src="savings.js"></script>
+
+
+            <!-- SAVINGS CONTENT -->
+            <div class="page-content">
+                <div class="page-heading">
+                    <div>
+                        <h1>Savings</h1>
+                        <p>Grow your money automatically with flexible savings plans.</p>
+                    </div>
+                </div>
+
+            
+                                  <!-- SAVINGS BALANCE CARD  -->
+
+
+                <section class="savings-banner">
+
+                    <div class="banner-content">
+
+                        <small>
+                            Total Savings Balance
+                            <i class="fa-regular fa-eye" id="toggleBalance"></i>
+                        </small>
+
+                        <h2 id="savingsBalance">₦1,245,000.00</h2>
+
+                        <p>
+                            Total Interest Earned:
+                            <strong>₦25,650.45</strong>
+                        </p>
+
+                    </div>
+
+                    <div class="banner-image">
+                        <img src="/images/save-fault.png" alt="Savings Banner">
+
+                        <button id="saveNowBtn">
+                            Save Now
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+                               <!-- SUMMARY CARDS -->
+
+
+                <section class="summary-cards">
+
+                    <div class="summary-card">
+
+                        <div class="summary-icon green">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>Interest Earned</h4>
+
+                            <h2>₦28,650.45</h2>
+
+                            <span>
+                                <i class="fa-solid fa-arrow-up"></i>
+                                12.5% vs last month
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="summary-card">
+
+                        <div class="summary-icon purple">
+                            <i class="fa-solid fa-lock"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>Active Plans</h4>
+
+                            <h2>5 Plans</h2>
+
+                            <span class="link">View all</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="summary-card">
+
+                        <div class="summary-icon orange">
+                            <i class="fa-solid fa-calendar-days"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>Next Auto Save</h4>
+
+                            <h2>Tomorrow</h2>
+
+                            <span>₦10,000.00</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="summary-card">
+
+                        <div class="summary-icon blue">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>Auto Save</h4>
+
+                            <h2>Active</h2>
+
+                            <span>₦10,000 Weekly</span>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                               <!-- SAVINGS PLANS -->
+
+
+                <section class="plans-section">
+
+                    <div class="section-title">
+
+                        <h2>My Savings Plans</h2>
+
+                        <a href="#">View all plans</a>
+
+                    </div>
+
+                    <div class="plans-grid">
+
+                        <!-- PLAN 1 -->
+
+                        <div class="plan-card">
+
+                            <div class="plan-header">
+
+                                <div class="plan-icon green">
+
+                                    <i class="fa-solid fa-seedling"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <h3>Emergency Fund</h3>
+
+                                    <span class="tag green-tag">
+                                        Flex Save
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <h2>₦420,000.00</h2>
+
+                            <p>of ₦500,000.00</p>
+
+                            <div class="progress">
+
+                                <div class="progress-bar green-progress" style="width:84%"></div>
+
+                            </div>
+
+                            <div class="plan-footer">
+
+                                <span>84%</span>
+
+                                <span>5.5% p.a</span>
+
+                            </div>
+
+                            <div class="plan-buttons">
+
+                                <button class="deposit">
+                                    Deposit
+                                </button>
+
+                                <button class="withdraw">
+                                    Withdraw
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <!-- PLAN 2 -->
+
+                        <div class="plan-card">
+
+                            <div class="plan-header">
+
+                                <div class="plan-icon purple">
+
+                                    <i class="fa-solid fa-plane"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <h3>Vacation Fund</h3>
+
+                                    <span class="tag purple-tag">
+                                        Target Save
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <h2>₦145,000.00</h2>
+
+                            <p>of ₦300,000.00</p>
+
+                            <div class="progress">
+
+                                <div class="progress-bar purple-progress" style="width:48%"></div>
+
+                            </div>
+
+                            <div class="plan-footer">
+
+                                <span>48%</span>
+
+                                <span>6.0% p.a</span>
+
+                            </div>
+
+                            <div class="plan-buttons">
+
+                                <button class="deposit">
+                                    Deposit
+                                </button>
+
+                                <button class="withdraw">
+                                    Withdraw
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <!-- PLAN 3 -->
+
+                        <div class="plan-card">
+
+                            <div class="plan-header">
+
+                                <div class="plan-icon blue">
+
+                                    <i class="fa-solid fa-briefcase"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <h3>Business Expansion</h3>
+
+                                    <span class="tag blue-tag">
+                                        Target Save
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <h2>₦1,200,000.00</h2>
+
+                            <p>of ₦2,000,000.00</p>
+
+                            <div class="progress">
+
+                                <div class="progress-bar blue-progress" style="width:60%"></div>
+
+                            </div>
+
+                            <div class="plan-footer">
+
+                                <span>60%</span>
+
+                                <span>6.5% p.a</span>
+
+                            </div>
+
+                            <div class="plan-buttons">
+
+                                <button class="deposit">
+                                    Deposit
+                                </button>
+
+                                <button class="withdraw">
+                                    Withdraw
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            
+                            <!-- QUICK ACTIONS -->
+
+
+                <section class="quick-actions">
+
+                    <h2>Quick Actions</h2>
+
+                    <div class="actions-grid">
+
+                        <div class="action-card" id="createGoal">
+
+                            <div class="action-icon blue">
+
+                                <i class="fa-solid fa-plus"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Create Savings Goal</h3>
+
+                                <p>Start a new savings plan</p>
+
+                            </div>
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                        </div>
+
+                        <div class="action-card" id="quickDeposit">
+
+                            <div class="action-icon green">
+
+                                <i class="fa-solid fa-rotate"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Quick Deposit</h3>
+
+                                <p>Add money to your savings</p>
+
+                            </div>
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                        </div>
+
+                        <div class="action-card" id="quickWithdraw">
+
+                            <div class="action-icon orange">
+
+                                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Withdraw</h3>
+
+                                <p>Withdraw from your savings</p>
+
+                            </div>
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                        </div>
+
+                        <div class="action-card" id="autoSave">
+
+                            <div class="action-icon purple">
+
+                                <i class="fa-solid fa-toggle-on"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Enable Auto Save</h3>
+
+                                <p>Save automatically</p>
+
+                            </div>
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                        </div>
+
+                    </div>
+
+                </section>
+            </div>
+
+
+            <script src="savings.js"></script>
 </body>
+
 </html>
