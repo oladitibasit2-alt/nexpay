@@ -4,12 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="about.css">
 </head>
 <body>
      <header>
         <div class="heading">
             <img src="/assets/NexPay-logo.jpg">
+
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
 
             <nav>
                 <ul>
@@ -35,7 +40,6 @@
                         </a>
 
                         <ul class="dropdown">
-                            <li><a href="story.html" class="story"><i class="fas fas fa-history"></i>Our Story</a></li>
                             <li><a href="team.html" class="team"><i class="fas fab far fa-handshake"></i>Our Team</a></li>
                             <li><a href="career.html" class="career"><i class="fas far fa-id-card"></i>Careers</a></li>
                         </ul>
@@ -55,12 +59,176 @@
                 </ul>
             </nav>
             
-            <div class="sign-in">
+            <!-- <div class="sign-in">
                 <button class="login">Login</button>
                 <button class="sign-up">Sign Up</button>
-            </div>
+            </div> -->
         </div>
     </header>
+
+    <!-- hero-section -->
+
+    <section class="about-hero">
+
+            <div class="about-content">
+
+                <h1>Banking Built Around <span>You</span></h1>
+
+                <p>
+                    NexPay is committed to making digital banking
+                    simple, secure and accessible for everyone.
+                </p>
+
+            </div>
+
+            <div class="about-image"></div>
+
+    </section>
+
+    <section class="about-grid">
+
+        <div class="about-card">
+            <h3>Our Story</h3>
+            <p>Nexpay was found to solve everyday payment problems</p>
+        </div>
+
+        <div class="about-card">
+            <h3>Mission</h3>
+            <p>Affordable and secure financial services.</p>
+        </div>
+
+        <div class="about-card">
+            <h3>Vision</h3>
+            <p>Africa's trusted digital bank.</p>
+        </div>
+
+        <div class="about-card">
+            <i class="fas fa-lock"></i>
+            <h3>Security</h3>
+            <p>Your security is our priority</p>
+        </div>
+
+        <div class="about-card">
+            <i class="fas fa-lightbulb"></i>
+            <h3>Innovation</h3>
+            <p>We are technology to create better solution</p>
+        </div>
+
+        <div class="about-card">
+            <i class="fas fa-handshake"></i>
+            <h3>Transparency</h3>
+            <p>We are open and honest in everything</p>
+        </div>
+
+    </section>
+
+    <!-- footer -->
+
+    <footer>
+        <div class="last-design">
+            <div class="footer-logo">
+                <img src="/assets/nexpay-logo.png (2).png">
+                <p>Payment Made Faster. Manage your money, your way.</p>
+                <div>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <i class="fab fa-whatsapp"></i>
+                    <i class="fab fab fab fa-youtube-square"></i>
+                </div>
+            </div>
+
+            <div class="virtual-card">
+                <p>Product</p>
+                <p>Send Money</p>
+                <p>Virtual Card</p>
+                <p>Airtime & Data</p>
+                <p>Bill Payment</p>
+            </div>
+
+            <div class="help-center">
+                <p>Company</p>
+                <p>About Us</p>
+                <p>Careers</p>
+                <p>Contact</p>
+                <p>Help Center</p>
+            </div>
+
+            <div class="legal">
+                <p>Legal</p>
+                <p>Privacy Policy</p>
+                <p>Terms of Service</p>
+                <p>Security</p>
+            </div>
+
+            <div class="contacts">
+                <p>Contact</p>
+                <p>Nigeria.</p>
+                <p>+234 000 00 111</p>
+            </div>
+
+            <div class="download">
+                <p>Download our app</p>
+
+                <div class="google-play">
+                    <div>
+                        <i class="fab fa-google-play"></i>
+                    </div>
+
+                    <div>
+                        <p>Get it on</p>
+                        <h3>Google Play</h3>
+                    </div>
+                </div>
+
+                <div class="apple-store">
+                    <div>
+                        <i class="fab fab fa-apple"></i>
+                    </div>
+                    
+                    <div>
+                        <p>Download on</p>
+                    <h3>Apple store</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="reserve">
+            <div class="all">
+                <h3>c</h3>
+                <h5>2026 NexPay. All right reserved</h5>
+            </div>
+
+            <div class="privacy">
+                <p>Privacy Policy</p>
+                <p>All Right Reserve</p>
+                <p>Cookies</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const header = document.querySelector("header");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 20) {
+                header.classList.add("sticky");
+            } else {
+                header.classList.remove("sticky");
+            }
+        });
+
+        // bars
+
+        const menuBtn = document.querySelector(".menu-btn");
+        const nav = document.querySelector("nav");
+
+        menuBtn.addEventListener("click", () => {
+            nav.classList.toggle("active")
+        });
+        
+    </script>
 
 </body>
 </html>

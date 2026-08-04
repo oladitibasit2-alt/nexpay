@@ -580,7 +580,6 @@ nav ul li{
 .hidden{
     opacity: 0;
     transform: translateY(60px);
-
     transition: 1s;
 }
 
@@ -1161,11 +1160,6 @@ footer::before{
 
 @media (max-width: 390px) {
 
-    html .body{
-        overflow: hidden;
-        width: 100%;
-    }
-
     .heading{
         display: flex;
         justify-content: space-between;
@@ -1182,6 +1176,7 @@ footer::before{
         position: sticky;
         z-index: 1000;
         top: 0;
+        background-color: white;
     }
 
     nav{
@@ -1264,8 +1259,6 @@ footer::before{
         margin-left: 0;
         display: flex;
         gap: 15px;
-        /* padding: 3px; */
-        /* font-size: 2px; */
     }
 
     #typing{
@@ -1315,7 +1308,7 @@ footer::before{
     }
 
     .trusted{
-        margin-top: -250px;
+        margin-top: -300px;
     }
 
     .trusted p{
@@ -1423,6 +1416,7 @@ footer::before{
         flex-direction: column-reverse;
         /* margin-top: 5px; */
         height: 50%;
+        padding: 20px;
     }
 
     .misplace{
@@ -1548,8 +1542,9 @@ footer::before{
     }
 
     .card{
-        width: 20rem;
+        width: 100%;
         display: flex;
+        max-width: 20rem;
         /* justify-content: center;
         align-items: center; */
     }
@@ -1558,8 +1553,9 @@ footer::before{
         display: flex;
         flex-direction: column;
         gap: 20px;
-        width: 20rem;
-        margin-left: -40px;
+        width: 100%;
+        max-width: 20rem;
+        /* margin-left: -40px; */
     }
 
     .get{
@@ -1577,7 +1573,12 @@ footer::before{
 
     .create{
         width: 100%;
+        /* font-size: 5px; */
     }
+
+.lock-icon{
+    display: none;
+}
 
     .last-design{
         padding: 10px;

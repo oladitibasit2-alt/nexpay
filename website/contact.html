@@ -4,12 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="contact.css">
 </head>
 <body>
      <header>
         <div class="heading">
             <img src="/assets/NexPay-logo.jpg">
+
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
 
             <nav>
                 <ul>
@@ -35,7 +40,6 @@
                         </a>
 
                         <ul class="dropdown">
-                            <li><a href="story.html" class="story"><i class="fas fas fa-history"></i>Our Story</a></li>
                             <li><a href="team.html" class="team"><i class="fas fab far fa-handshake"></i>Our Team</a></li>
                             <li><a href="career.html" class="career"><i class="fas far fa-id-card"></i>Careers</a></li>
                         </ul>
@@ -55,12 +59,183 @@
                 </ul>
             </nav>
             
-            <div class="sign-in">
+            <!-- <div class="sign-in">
                 <button class="login">Login</button>
                 <button class="sign-up">Sign Up</button>
-            </div>
+            </div> -->
         </div>
     </header>
+
+    <!-- hero-section -->
+
+    <section class="contact">
+
+        <div class="contact-left">
+
+            <h1>We're Here to <span>Help</span></h1>
+
+            <p>
+                Have a question or need support?
+                Reach out to us anytime.
+            </p>
+
+            <div class="contact-box">
+                <i class="fas fa-envelope"></i>
+
+                <div>
+                    <h3>Email</h3>
+                    <p>support@nexpay.com</p>
+                </div>
+            </div>
+
+            <div class="contact-box">
+                <i class="fas fa-phone"></i>
+
+                <div>
+                    <h3>Call Us</h3>
+                    <p>+234 800 123 4567</p>
+                </div>
+            </div>
+
+            <div class="contact-box">
+                <i class="fas fa-comments"></i>
+
+                <div>
+                    <h3>Live Chat</h3>
+                    <p>Available 24/7</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="contact-right">
+
+            <form>
+
+                <input type="text" placeholder="Full Name">
+
+                <input type="email" placeholder="Email Address">
+
+                <input type="text" placeholder="Subject">
+
+                <textarea placeholder="Your Message"></textarea>
+
+                <button>Send Message</button>
+
+            </form>
+
+        </div>
+
+</section>
+
+
+<!-- footer -->
+
+<footer>
+        <div class="last-design">
+            <div class="footer-logo">
+                <img src="/assets/nexpay-logo.png (2).png">
+                <p>Payment Made Faster. Manage your money, your way.</p>
+                <div>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <i class="fab fa-whatsapp"></i>
+                    <i class="fab fab fab fa-youtube-square"></i>
+                </div>
+            </div>
+
+            <div class="virtual-card">
+                <p>Product</p>
+                <p>Send Money</p>
+                <p>Virtual Card</p>
+                <p>Airtime & Data</p>
+                <p>Bill Payment</p>
+            </div>
+
+            <div class="help-center">
+                <p>Company</p>
+                <p>About Us</p>
+                <p>Careers</p>
+                <p>Contact</p>
+                <p>Help Center</p>
+            </div>
+
+            <div class="legal">
+                <p>Legal</p>
+                <p>Privacy Policy</p>
+                <p>Terms of Service</p>
+                <p>Security</p>
+            </div>
+
+            <div class="contacts">
+                <p>Contact</p>
+                <p>Nigeria.</p>
+                <p>+234 000 00 111</p>
+            </div>
+
+            <div class="download">
+                <p>Download our app</p>
+
+                <div class="google-play">
+                    <div>
+                        <i class="fab fa-google-play"></i>
+                    </div>
+
+                    <div>
+                        <p>Get it on</p>
+                        <h3>Google Play</h3>
+                    </div>
+                </div>
+
+                <div class="apple-store">
+                    <div>
+                        <i class="fab fab fa-apple"></i>
+                    </div>
+                    
+                    <div>
+                        <p>Download on</p>
+                    <h3>Apple store</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="reserve">
+            <div class="all">
+                <h3>c</h3>
+                <h5>2026 NexPay. All right reserved</h5>
+            </div>
+
+            <div class="privacy">
+                <p>Privacy Policy</p>
+                <p>All Right Reserve</p>
+                <p>Cookies</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const header = document.querySelector("header");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 20) {
+                header.classList.add("sticky");
+            } else {
+                header.classList.remove("sticky");
+            }
+        });
+
+        // bars
+
+        const menuBtn = document.querySelector(".menu-btn");
+        const nav = document.querySelector("nav");
+
+        menuBtn.addEventListener("click", () => {
+            nav.classList.toggle("active")
+        });
+        
+    </script>
 
 </body>
 </html>
