@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nexpay Savings</title>
     <link rel="stylesheet" href="savings.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
@@ -16,7 +16,7 @@
 
         <aside class="sidebar" id="sidebar">
             <div class="logo-container">
-                <img src="/images/nexpay-logo.png.png" alt="">
+                <img src="/images/nexpay-logo.png.png" alt="Nexpay Logo">
             </div>
 
             <!-- SIDEBAR BALANCE -->
@@ -63,7 +63,7 @@
                     <span>Transactions</span>
                 </a>
 
-                <a href="cards.html" class="nav-item ">
+                <a href="cards.html" class="nav-item">
                     <span class="nav-icon">
                         <i class="fa-regular fa-credit-card"></i>
                     </span>
@@ -98,25 +98,24 @@
                     <span>Savings</span>
                 </a>
 
-
             </nav>
 
             <!-- SIDEBAR BOTTOM -->
 
             <div class="sidebar-bottom">
 
-
                 <a href="settings.html" class="nav-item">
                     <span class="nav-icon"><i class="fa-solid fa-gear"></i></span>
                     <span>Settings</span>
                 </a>
 
-
                 <button class="logout-button" id="logoutBtn">
                     <span><i class="fa-solid fa-arrow-right-from-bracket"></i></span>
                     <span>Log out</span>
                 </button>
+
             </div>
+
         </aside>
 
         <!-- MAIN CONTENT -->
@@ -154,7 +153,6 @@
                 </div>
             </header>
 
-
             <!-- SAVINGS CONTENT -->
             <div class="page-content">
                 <div class="page-heading">
@@ -164,9 +162,7 @@
                     </div>
                 </div>
 
-            
-                                  <!-- SAVINGS BALANCE CARD  -->
-
+                <!-- SAVINGS BALANCE CARD -->
 
                 <section class="savings-banner">
 
@@ -174,7 +170,8 @@
 
                         <small>
                             Total Savings Balance
-                            <i class="fa-regular fa-eye" id="toggleBalance"></i>
+                            <!-- FIXED: Changed ID to toggleSavingsBalance to avoid conflict -->
+                            <i class="fa-regular fa-eye" id="toggleSavingsBalance"></i>
                         </small>
 
                         <h2 id="savingsBalance">₦1,245,000.00</h2>
@@ -198,9 +195,7 @@
 
                 </section>
 
-
-                               <!-- SUMMARY CARDS -->
-
+                <!-- SUMMARY CARDS -->
 
                 <section class="summary-cards">
 
@@ -281,8 +276,7 @@
 
                 </section>
 
-                               <!-- SAVINGS PLANS -->
-
+                <!-- SAVINGS PLANS -->
 
                 <section class="plans-section">
 
@@ -326,7 +320,7 @@
 
                             <div class="progress">
 
-                                <div class="progress-bar green-progress" style="width:84%"></div>
+                                <div class="progress-bar green-progress" data-width="84%"></div>
 
                             </div>
 
@@ -382,7 +376,7 @@
 
                             <div class="progress">
 
-                                <div class="progress-bar purple-progress" style="width:48%"></div>
+                                <div class="progress-bar purple-progress" data-width="48%"></div>
 
                             </div>
 
@@ -438,7 +432,7 @@
 
                             <div class="progress">
 
-                                <div class="progress-bar blue-progress" style="width:60%"></div>
+                                <div class="progress-bar blue-progress" data-width="60%"></div>
 
                             </div>
 
@@ -468,9 +462,7 @@
 
                 </section>
 
-            
-                            <!-- QUICK ACTIONS -->
-
+                <!-- QUICK ACTIONS -->
 
                 <section class="quick-actions">
 
@@ -478,7 +470,8 @@
 
                     <div class="actions-grid">
 
-                        <div class="action-card" id="createGoal">
+                        <!-- FIXED: Added data-action attributes and removed conflicting IDs -->
+                        <div class="action-card" data-action="goal">
 
                             <div class="action-icon blue">
 
@@ -498,7 +491,7 @@
 
                         </div>
 
-                        <div class="action-card" id="quickDeposit">
+                        <div class="action-card" data-action="deposit">
 
                             <div class="action-icon green">
 
@@ -518,7 +511,7 @@
 
                         </div>
 
-                        <div class="action-card" id="quickWithdraw">
+                        <div class="action-card" data-action="withdraw">
 
                             <div class="action-icon orange">
 
@@ -538,7 +531,7 @@
 
                         </div>
 
-                        <div class="action-card" id="autoSave">
+                        <div class="action-card" data-action="autosave">
 
                             <div class="action-icon purple">
 
@@ -561,10 +554,14 @@
                     </div>
 
                 </section>
+
             </div>
 
+        </main>
 
-            <script src="savings.js"></script>
+    </div>
+
+    <script src="savings.js"></script>
 </body>
 
 </html>
