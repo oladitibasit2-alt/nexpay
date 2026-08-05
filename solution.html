@@ -4,12 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="solution.css">
 </head>
 <body>
      <header>
         <div class="heading">
             <img src="/assets/NexPay-logo.jpg">
+
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
 
             <nav>
                 <ul>
@@ -35,7 +40,6 @@
                         </a>
 
                         <ul class="dropdown">
-                            <li><a href="story.html" class="story"><i class="fas fas fa-history"></i>Our Story</a></li>
                             <li><a href="team.html" class="team"><i class="fas fab far fa-handshake"></i>Our Team</a></li>
                             <li><a href="career.html" class="career"><i class="fas far fa-id-card"></i>Careers</a></li>
                         </ul>
@@ -63,53 +67,53 @@
     </header>
 
     <section class="solution-hero">
-    <h1>Solutions Built for <span>Every Need</span></h1>
+        <h1>Solutions Built for <span style="color: #2563eb;">Every Need</span></h1>
 
-    <p>
-        Whether you're sending money, growing a business,
-        or making international payments,
-        NexPay has the right solution for you.
-    </p>
+        <p>
+            Whether you're sending money, growing a business,
+            or making international payments,
+            NexPay has the right solution for you.
+        </p>
 
-    <div class="solution-container">
+        <div class="solution-container">
 
-        <div class="solution-card">
-            <i class="fas fa-user"></i>
-            <h3>Personal Banking</h3>
-            <p>Manage your money with ease and confidence.</p>
+            <div class="solution-card">
+                <i class="fas fa-user"></i>
+                <h3>Personal Banking</h3>
+                <p>Manage your money with ease and confidence.</p>
+            </div>
+
+            <div class="solution-card">
+                <i class="fas fas fa-briefcase"></i>
+                <h3>Business Banking</h3>
+                <p>Powerful banking tools for growing businesses.</p>
+            </div>
+
+            <div class="solution-card">
+                <i class="fas fa-globe"></i>
+                <h3>International Transfers</h3>
+                <p>Send money globally with low fees.</p>
+            </div>
+
+            <div class="solution-card">
+                <i class="fas fa-file-invoice-dollar"></i>
+                <h3>Bill Payments</h3>
+                <p>Pay electricity, airtime and internet bills instantly.</p>
+            </div>
+
+            <div class="solution-card">
+                <i class="fas fa-piggy-bank"></i>
+                <h3>Savings</h3>
+                <p>Save automatically and grow your money.</p>
+            </div>
+
+            <div class="solution-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Investments</h3>
+                <p>Invest confidently with secure financial products.</p>
+            </div>
+
         </div>
-
-        <div class="solution-card">
-            <i class="fas fa-briefcase"></i>
-            <h3>Business Banking</h3>
-            <p>Powerful banking tools for growing businesses.</p>
-        </div>
-
-        <div class="solution-card">
-            <i class="fas fa-globe"></i>
-            <h3>International Transfers</h3>
-            <p>Send money globally with low fees.</p>
-        </div>
-
-        <div class="solution-card">
-            <i class="fas fa-file-invoice-dollar"></i>
-            <h3>Bill Payments</h3>
-            <p>Pay electricity, airtime and internet bills instantly.</p>
-        </div>
-
-        <div class="solution-card">
-            <i class="fas fa-piggy-bank"></i>
-            <h3>Savings</h3>
-            <p>Save automatically and grow your money.</p>
-        </div>
-
-        <div class="solution-card">
-            <i class="fas fa-chart-line"></i>
-            <h3>Investments</h3>
-            <p>Invest confidently with secure financial products.</p>
-        </div>
-
-    </div>
 </section>
 
 <footer>
@@ -195,6 +199,29 @@
             </div>
         </div>
     </footer>
+
+
+    <script>
+        const header = document.querySelector("header");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 20) {
+                header.classList.add("sticky");
+            } else {
+                header.classList.remove("sticky");
+            }
+        });
+
+        // bars
+
+        const menuBtn = document.querySelector(".menu-btn");
+        const nav = document.querySelector("nav");
+
+        menuBtn.addEventListener("click", () => {
+            nav.classList.toggle("active")
+        });
+        
+    </script>
 
 </body>
 </html>
