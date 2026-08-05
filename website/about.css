@@ -64,7 +64,6 @@ a {
     text-decoration: none;
 }
 
-/* ===== NAVIGATION ===== */
 nav ul {
     list-style: none;
     display: flex;
@@ -110,13 +109,34 @@ nav ul li {
     color: #eaf0f2;
 }
 
+.dropdown-parent {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
 .dropdown-parent:hover .dropdown {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
 }
 
-/* ===== HERO SECTION ===== */
+.send,
+.receive,
+.virtual,
+.solution,
+.story,
+.team,
+.career,
+.email,
+.whatsapp,
+.support {
+    text-decoration: none;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+
+/* ===== ABOUT HERO SECTION ===== */
 .about-hero {
     display: flex;
     justify-content: space-between;
@@ -141,6 +161,7 @@ nav ul li {
 .about-content p {
     line-height: 1.8;
     font-size: 18px;
+    color: #6b7280;
 }
 
 .about-image {
@@ -163,9 +184,12 @@ nav ul li {
 }
 
 .about-card {
-    background: linear-gradient(135deg, #061e52 0%, #2563eb 100%);
+    background: linear-gradient(135deg, #061e52 0%, var(--primary-color) 100%);
     border-radius: 20px;
     padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
     color: white;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
@@ -179,7 +203,6 @@ nav ul li {
 
 .about-card h3 {
     font-size: 25px;
-    margin-bottom: 10px;
 }
 
 .about-card p {
@@ -287,13 +310,13 @@ footer::before {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    padding: 25px;
+    padding: 25px 30px;
     color: white;
 }
 
 .all {
     display: flex;
-    gap: 10px;
+    gap: 15px;
     align-items: center;
     flex-wrap: wrap;
 }
@@ -306,12 +329,14 @@ footer::before {
     display: flex;
     justify-content: center;
     align-items: center;
+    min-width: 28px;
+    min-height: 28px;
 }
 
 .privacy {
     display: flex;
     flex-direction: row;
-    gap: 15px;
+    gap: 20px;
     flex-wrap: wrap;
 }
 
@@ -344,7 +369,7 @@ footer::before {
     }
 
     .about-image {
-        height: 450px;
+        height: 400px;
     }
 
     .about-grid {
@@ -394,6 +419,8 @@ footer::before {
         box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
         padding: 20px 0;
         z-index: 999;
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
     }
 
     nav.active {
@@ -447,11 +474,15 @@ footer::before {
         font-size: 16px;
     }
 
-    /* HERO */
+    .sign-in {
+        display: none;
+    }
+
+    /* ABOUT HERO */
     .about-hero {
         flex-direction: column-reverse;
-        padding: 30px 20px;
-        gap: 25px;
+        padding: 35px 20px;
+        gap: 30px;
         text-align: center;
     }
 
@@ -479,11 +510,12 @@ footer::before {
         grid-template-columns: 1fr;
         padding: 0 15px;
         gap: 15px;
+        margin-top: 20px;
     }
 
     .about-card {
-        padding: 25px 20px;
         width: 100%;
+        padding: 25px 20px;
     }
 
     .about-card h3 {
@@ -530,13 +562,6 @@ footer::before {
         font-size: 18px;
     }
 
-    .virtual-card a,
-    .help-center a,
-    .legal a,
-    .contacts a {
-        font-size: 14px;
-    }
-
     .google-play,
     .apple-store {
         width: 180px;
@@ -550,12 +575,6 @@ footer::before {
 
     .all {
         justify-content: center;
-    }
-
-    .all h3 {
-        width: 28px;
-        height: 28px;
-        font-size: 12px;
     }
 
     .privacy {
@@ -601,12 +620,10 @@ footer::before {
     .apple-store {
         width: 150px;
         font-size: 7px;
+        padding: 6px 10px;
     }
 
     .footer-logo img {
         width: 100px;
     }
 }
-
-/* ===== ADD JAVASCRIPT FOR MOBILE MENU ===== */
-/* Add this script to your HTML or include in your JS file */
