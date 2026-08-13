@@ -114,6 +114,9 @@ nav ul li a.active::after {
     background: var(--primary-color);
     border-radius: 2px;
 }
+nav button {
+width: 100%;
+}
 
 /* Dropdown */
 .dropdown {
@@ -237,6 +240,13 @@ nav ul li a.active::after {
     display: flex;
     align-items: center;
 }
+/* .overlay{
+       min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+} */
 
 .hero {
     padding: 80px;
@@ -1089,15 +1099,13 @@ footer::before {
         font-size: 16px;
     }
 
-    .sign-in {
-        display: none;
-    }
-
     /* HERO */
     .hero-section {
         background-size: cover;
         min-height: 80vh;
-    }
+        background-image: none;
+        background: radial-gradient(circle,  #2575fc, #ffffff);
+        }
 
     .hero {
         padding: 30px 20px;
